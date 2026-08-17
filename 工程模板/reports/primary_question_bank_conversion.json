@@ -1,0 +1,1389 @@
+{
+  "questionBankId": "substation-primary",
+  "source": "D:\\iwen-codex\\Question-2\\变电一次.xlsx",
+  "questionCount": 411,
+  "typeCounts": {
+    "judgment": 150,
+    "multiple": 79,
+    "single": 182
+  },
+  "sheets": [
+    {
+      "name": "变电检修（变压器）",
+      "questionCount": 379,
+      "blankRowsIgnored": 807,
+      "formulaCellCount": 0,
+      "formulaCells": []
+    },
+    {
+      "name": "Sheet1",
+      "questionCount": 32,
+      "blankRowsIgnored": 6,
+      "formulaCellCount": 0,
+      "formulaCells": []
+    }
+  ],
+  "fieldMapping": {
+    "最左侧数字（A列）": "originalNumber",
+    "题型（F列）": "type",
+    "试题正文（G列）": "stem",
+    "试题选项（H列，按$;$拆分）": "options",
+    "试题答案（I列）": "correctAnswer",
+    "试题编号（E列）": "仅在存在时辅助生成稳定ID，不写入前端字段"
+  },
+  "ignoredFields": [
+    "适用等级",
+    "难度",
+    "答题分数",
+    "答题时间",
+    "自变参数选项",
+    "参数M数据集",
+    "应变参数内容",
+    "答案解析",
+    "答案要点及评分标准",
+    "依据 出处",
+    "出题人",
+    "备注",
+    "知识点编码"
+  ],
+  "missingLeftmostNumberCount": 189,
+  "missingSourceIdCount": 358,
+  "nonUniqueOriginalNumbers": {
+    "1": 44,
+    "2": 18,
+    "3": 105,
+    "4": 55
+  },
+  "anomalyCount": 190,
+  "anomalies": [
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 193,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 194,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 195,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 196,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 197,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 198,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 199,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 200,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 201,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 202,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 203,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 204,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 205,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 206,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 207,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 208,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 209,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 210,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 211,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 212,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 213,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 214,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 215,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 216,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 217,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 218,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 219,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 220,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 221,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 222,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 223,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 224,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 225,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 226,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 227,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 228,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 229,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 230,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 231,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 232,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 233,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 234,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 235,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 236,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 237,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 238,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 239,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 240,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 241,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 242,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 243,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 244,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 245,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 246,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 247,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 248,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 249,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 250,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 251,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 252,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 253,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 254,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 255,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 256,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 257,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 258,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 259,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 260,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 261,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 262,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 263,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 264,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 265,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 266,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 267,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 268,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 269,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 270,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 271,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 272,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 273,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 274,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 275,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 276,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 277,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 278,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 279,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 280,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 281,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 282,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 283,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 284,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 285,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 286,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 287,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 288,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 289,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 290,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 291,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 292,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 293,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 294,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 295,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 296,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 297,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 298,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 299,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 300,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 301,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 302,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 303,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 304,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 305,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 306,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 307,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 308,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 309,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 310,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 311,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 312,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 313,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 314,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 315,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 316,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 317,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 318,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 319,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 320,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 321,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 322,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 323,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 324,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 325,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 326,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 327,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 328,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 329,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 330,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 331,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 332,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 333,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 334,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 335,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 336,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 337,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 338,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 339,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 340,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 341,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 342,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 343,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 344,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 345,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 346,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 347,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 348,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 349,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 350,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 351,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 352,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 353,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 354,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 355,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 356,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 357,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 358,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 359,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 360,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 361,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 362,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 363,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 364,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 365,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 366,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 367,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 368,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 369,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 370,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 371,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 372,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 373,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 374,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 375,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 376,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 377,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 378,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 379,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 380,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "sheet": "变电检修（变压器）",
+      "row": 381,
+      "originalNumber": "",
+      "issue": "最左侧数字缺失",
+      "severity": "warning"
+    },
+    {
+      "issue": "重复题目文本",
+      "count": 2,
+      "stem": "电力变压器铁心用热轧硅钢片制造时，磁通密度应选择1.4～1.5T；用冷轧钢片制造时，磁通密度应选择()。",
+      "severity": "warning"
+    }
+  ]
+}

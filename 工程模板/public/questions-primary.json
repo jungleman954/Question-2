@@ -1,0 +1,6686 @@
+[
+  {
+    "id": "substation-primary:f2954fe29917",
+    "originalNumber": 1,
+    "sourceRow": 3,
+    "type": "single",
+    "stem": "测量高压开关柜主回路对地、相间绝缘电阻需用(____)V摇表，且绝缘电阻应≥500MΩ。",
+    "options": {
+      "A": "500",
+      "B": "1000",
+      "C": "1500",
+      "D": "2500"
+    },
+    "correctAnswer": "D",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:c416cd559155",
+    "originalNumber": 1,
+    "sourceRow": 4,
+    "type": "single",
+    "stem": "高压开关柜内手车开关拉出后，隔离带电部位的(____)应可靠封闭，禁止开启。",
+    "options": {
+      "A": "橡胶板",
+      "B": "绝缘板",
+      "C": "隔板",
+      "D": "挡板"
+    },
+    "correctAnswer": "D",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:0c12cd999d33",
+    "originalNumber": 1,
+    "sourceRow": 5,
+    "type": "single",
+    "stem": "开关柜触头镀银层厚度检测试验中，新建变电工程每个厂家每种型号的开关柜触头抽取一相的(____)触头进行检测，接触面为必检部位。",
+    "options": {
+      "A": "全部",
+      "B": "部分",
+      "C": "一个",
+      "D": "三个"
+    },
+    "correctAnswer": "A",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:4e9dc4de49dc",
+    "originalNumber": 1,
+    "sourceRow": 6,
+    "type": "single",
+    "stem": "依据变电安规，SF6配电装置发生大量泄漏等紧急情况时，人员应迅速撤出现场，开启所有排风机进行排风。未佩戴(____)人员禁止入内。",
+    "options": {
+      "A": "防毒面具或口罩",
+      "B": "防毒面具或正压式空气呼吸器",
+      "C": "口罩或正压式空气呼吸器",
+      "D": "护目眼镜或正压式空气呼吸器"
+    },
+    "correctAnswer": "B",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:8f10fd74cd30",
+    "originalNumber": 1,
+    "sourceRow": 7,
+    "type": "single",
+    "stem": "依据变电安规，使用金属外壳的电气工具时应戴(____)。",
+    "options": {
+      "A": "线手套",
+      "B": "绝缘手套",
+      "C": "口罩",
+      "D": "护目眼镜"
+    },
+    "correctAnswer": "B",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:5324c91b63a2",
+    "originalNumber": 1,
+    "sourceRow": 8,
+    "type": "single",
+    "stem": "依据“五级五控”要求，组合电器就位、组部件更换、筒体对接、密封面处理工序风险等级属于(____)",
+    "options": {
+      "A": "高",
+      "B": "中",
+      "C": "低"
+    },
+    "correctAnswer": "A",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:017f74d6b92e",
+    "originalNumber": 2,
+    "sourceRow": 9,
+    "type": "single",
+    "stem": "隔离开关关键点见证装配验收导电回路装配各转动部位灵活、平衡装置调整(____)；轴承（轴套）润滑良好、密封工艺符合要求。",
+    "options": {
+      "A": "到位",
+      "B": "良好",
+      "C": "圆滑",
+      "D": "有效"
+    },
+    "correctAnswer": "A",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:2069f6b647f6",
+    "originalNumber": 2,
+    "sourceRow": 10,
+    "type": "single",
+    "stem": "高压开关柜验收包括(____)、厂内验收、到货验收、隐蔽工程验收、中间验收、竣工（预）验收、启动验收等七个关键环节。",
+    "options": {
+      "A": "可研初设审查",
+      "B": "关键点验证",
+      "C": "出厂验收",
+      "D": "可研初设审核"
+    },
+    "correctAnswer": "A",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:6fa52c1e1456",
+    "originalNumber": 3,
+    "sourceRow": 11,
+    "type": "single",
+    "stem": "当GIS所有的气室全部安装完后，通过真空机对气室进行抽真空达到50Pa之后，保持时间不小于(____)。",
+    "options": {
+      "A": "1h",
+      "B": "2h",
+      "C": "3h",
+      "D": "1.5h"
+    },
+    "correctAnswer": "B",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:0941ddcf31d1",
+    "originalNumber": 3,
+    "sourceRow": 12,
+    "type": "single",
+    "stem": "高压隔离开关操动机构的验收检查时，操动机构在进行手动操作时，应(____)电动操作。",
+    "options": {
+      "A": "闭锁",
+      "B": "可以",
+      "C": "具备",
+      "D": "伴随"
+    },
+    "correctAnswer": "A",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:3bdcb7b89414",
+    "originalNumber": 3,
+    "sourceRow": 13,
+    "type": "single",
+    "stem": "机构箱进水，各部轴销、连杆、拐臂、底架甚至底座轴承锈蚀，造成分合不到位。连杆、传动连接部位、闸刀触头架支撑件等强度不足断裂，造成分合闸不到位，处理方法为(____)。",
+    "options": {
+      "A": "对机构及锈蚀部件进行解体检修，更换不合格元件。加强防锈措施，采用二硫化钼锂。更换带注油孔的传动底座",
+      "B": "对机构及锈蚀部件进行解体检修，更换不合格元件",
+      "C": "当按分合闸按钮不启动时，要首先检查操作电源是否完好，然后检查各相关元件。发现元件损坏时应更换，并查明原因",
+      "D": "当按分合闸按钮不启动时，检查各相关元件。发现元件损坏时应更换，并查明原因。二次回路的关键是各个元件的可靠性，必须选择质量可靠的二次元件"
+    },
+    "correctAnswer": "A",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:bea0f5b16783",
+    "originalNumber": 3,
+    "sourceRow": 14,
+    "type": "single",
+    "stem": "现场检查发现开关柜面板绿灯亮，且测量开关柜继电器室内端子排断路器合闸控制回路接点有负电，则故障原因可能为(____)。",
+    "options": {
+      "A": "合闸线圈烧毁",
+      "B": "分闸线圈烧毁",
+      "C": "弹簧未储能",
+      "D": "自动化装置误发信号"
+    },
+    "correctAnswer": "D",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:D0305L6506",
+    "originalNumber": 3,
+    "sourceRow": 15,
+    "type": "single",
+    "stem": "大电流开关柜（2500A及以上）、PT柜活门档板采用(____)材料。",
+    "options": {
+      "A": "金属",
+      "B": "机械型SMC制品",
+      "C": "电气型SMC制品",
+      "D": "通用型SMC制品"
+    },
+    "correctAnswer": "C",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:92988cb766c8",
+    "originalNumber": 3,
+    "sourceRow": 16,
+    "type": "single",
+    "stem": "从原理上讲，对SF6断路器应监视SF6气体的密度，而不是监视气体的压力。但是在工程实践中要监视其密度是非常困难的事情。只能测量气体的压力，再通过一定的(____)，比较粗略地估计SF6气体是否漏气。",
+    "options": {
+      "A": "压力—温度修正",
+      "B": "压力—湿度修正",
+      "C": "压力—海拔修正",
+      "D": "压力—纯度修正"
+    },
+    "correctAnswer": "A",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:3833894fbba1",
+    "originalNumber": 3,
+    "sourceRow": 17,
+    "type": "single",
+    "stem": "隔离开关因分、合闸定位螺钉调整不当、辅助开关及限位开关行程调整不当、连杆弯曲变形使其长度改变等原因造成传动不到位时，处理方法为(____)。",
+    "options": {
+      "A": "检查定位螺钉和辅助开关等元件，发现异常进行调整，对有变形的连杆，应查明原因及时消除",
+      "B": "对机构及锈蚀部件进行解体检修，更换不合格元件。加强防锈措施，采用二硫化钼锂。更换带注油孔的传动底座",
+      "C": "当按分合闸按钮不启动时，检查各相关元件。发现元件损坏时应更换，并查明原因",
+      "D": "当按分合闸按钮不启动时，要首先检查操作电源是否完好，然后检查各相关元件。发现元件损坏时应更换，并查明原因"
+    },
+    "correctAnswer": "A",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:4715956f624f",
+    "originalNumber": 3,
+    "sourceRow": 18,
+    "type": "single",
+    "stem": "真空断路器灭弧室屏蔽罩的作用之一是可以改善灭弧室内部电场分布的均匀性，有利于(____)局部场强，促进真空灭弧室小型化。",
+    "options": {
+      "A": "扩散",
+      "B": "增加",
+      "C": "降低",
+      "D": "增强"
+    },
+    "correctAnswer": "C",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:945dc0088471",
+    "originalNumber": 3,
+    "sourceRow": 19,
+    "type": "single",
+    "stem": "对未纳入国家特种设备管理范围的车辆，应实行“(____)”制度",
+    "options": {
+      "A": "持证上岗",
+      "B": "准驾证",
+      "C": "登记在册",
+      "D": "上级审批"
+    },
+    "correctAnswer": "B",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:2625a516e149",
+    "originalNumber": 3,
+    "sourceRow": 20,
+    "type": "single",
+    "stem": "GIS局部放电超声波检测结果，判断为电晕放电缺陷的依据是(____)。",
+    "options": {
+      "A": "信号水平高、峰值/有效值高、50Hz频率相关性低、100Hz频率相关性高、相位无",
+      "B": "信号水平低、峰值/有效值低、50Hz频率相关性高、100Hz频率相关性低、相位关系有",
+      "C": "信号水平高、峰值/有效值高、50Hz频率相关性低、100Hz频率相关性高、相位关系有",
+      "D": "信号水平低、峰值/有效值低、50Hz频率相关性高、100Hz频率相关性低、相位无"
+    },
+    "correctAnswer": "B",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:2d2cd5bbe5f5",
+    "originalNumber": 3,
+    "sourceRow": 21,
+    "type": "single",
+    "stem": "依据变电安规，电焊机的外壳应可靠接地，接地电阻不得大于(____)。",
+    "options": {
+      "A": "4Ω",
+      "B": "6Ω",
+      "C": "8Ω",
+      "D": "10Ω"
+    },
+    "correctAnswer": "A",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:df13147508f9",
+    "originalNumber": 3,
+    "sourceRow": 22,
+    "type": "single",
+    "stem": "断路器失灵保护动作的条件是：(____)和断路器中还有电流。",
+    "options": {
+      "A": "保护动作未返回",
+      "B": "保护动作已返回",
+      "C": "保护未动作",
+      "D": "保护动作中"
+    },
+    "correctAnswer": "A",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:37bee348f2d3",
+    "originalNumber": 3,
+    "sourceRow": 23,
+    "type": "single",
+    "stem": "依据“五级五控”要求，工作票发送签发时校验是否关联(____)。",
+    "options": {
+      "A": "计划",
+      "B": "勘察",
+      "C": "方案",
+      "D": "标准作业卡"
+    },
+    "correctAnswer": "C",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:179194f60e80",
+    "originalNumber": 3,
+    "sourceRow": 24,
+    "type": "single",
+    "stem": "隔离开关出厂验收试验验收机械特性试验和机械操作隔离开关和所配接地开关间机械闭锁应(____)。",
+    "options": {
+      "A": "可靠",
+      "B": "实用",
+      "C": "快速",
+      "D": "缓慢"
+    },
+    "correctAnswer": "A",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:3e0fbac51ba3",
+    "originalNumber": 3,
+    "sourceRow": 25,
+    "type": "single",
+    "stem": "开关柜内空气绝缘净距离：12kV≥(____)mm，24kV≥180mm，40.5kV≥(____)mm。",
+    "options": {
+      "A": "75；125",
+      "B": "125；180",
+      "C": "180；300",
+      "D": "125；300"
+    },
+    "correctAnswer": "D",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:a2455d570e69",
+    "originalNumber": 3,
+    "sourceRow": 26,
+    "type": "single",
+    "stem": "隔离开关整体更换项目中传动部件组装时，转动轴承、拐臂等部件，安装位置正确固定牢固，齿轮咬合准确(____)。",
+    "options": {
+      "A": "转动方便",
+      "B": "操作轻便灵活",
+      "C": "操作方便",
+      "D": "部件清洁"
+    },
+    "correctAnswer": "B",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:7ae02bb4edb2",
+    "originalNumber": 3,
+    "sourceRow": 27,
+    "type": "single",
+    "stem": "数字万用表在测量未知的量程时应尽量选择(____)的量程测量。",
+    "options": {
+      "A": "较大",
+      "B": "较小",
+      "C": "最大",
+      "D": "最小"
+    },
+    "correctAnswer": "C",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:81024d8a3002",
+    "originalNumber": 3,
+    "sourceRow": 28,
+    "type": "single",
+    "stem": "绝缘电阻表试品表面脏污、油渍等会使其表面泄漏电流增大，表面绝缘下降，为获得正确的测量结果，应确保试品表面洁净，必要时加装(____)。",
+    "options": {
+      "A": "接地线",
+      "B": "屏蔽线",
+      "C": "个人保安线",
+      "D": "防尘罩"
+    },
+    "correctAnswer": "B",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:1bc42a9018cc",
+    "originalNumber": 3,
+    "sourceRow": 29,
+    "type": "single",
+    "stem": "SF6湿度检测应在良好的天气下进行，风力大于(____)级时，不宜在室外进行该项工作。",
+    "options": {
+      "A": "3",
+      "B": "4",
+      "C": "5",
+      "D": "6"
+    },
+    "correctAnswer": "C",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:0e57653cb062",
+    "originalNumber": 3,
+    "sourceRow": 30,
+    "type": "single",
+    "stem": "分合闸指示灯更换时，选取的新指示灯安装匹配，安装前，用万用表测量新指示灯电阻值，电阻值满足要求，避免因新指示灯短路接入二次回路后造成(____)。",
+    "options": {
+      "A": "直流短路",
+      "B": "交流短路",
+      "C": "交直流短路",
+      "D": "断路"
+    },
+    "correctAnswer": "A",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:dcec5ad6cd00",
+    "originalNumber": 4,
+    "sourceRow": 31,
+    "type": "single",
+    "stem": "测得断路器分闸时相间最大不同期时间，以下数据合格的是(____)ms。",
+    "options": {
+      "A": "3.6",
+      "B": "3.5",
+      "C": "2.9",
+      "D": "3.1"
+    },
+    "correctAnswer": "C",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:D0305L6518",
+    "originalNumber": 4,
+    "sourceRow": 32,
+    "type": "single",
+    "stem": "开关柜柜体与基础间的垫铁不超过(____)片，各片间焊接牢固。",
+    "options": {
+      "A": "2",
+      "B": "3",
+      "C": "4",
+      "D": "5"
+    },
+    "correctAnswer": "B",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:3226d0f01d91",
+    "originalNumber": 1,
+    "sourceRow": 33,
+    "type": "single",
+    "stem": "变压器的故障性质为木质故障时，说明运行中的变压器轻瓦斯保护动作收集的为(  )气体。",
+    "options": {
+      "A": "黄色不易燃",
+      "B": "无色易燃气体",
+      "C": "蓝色易燃气体",
+      "D": "粉色气体"
+    },
+    "correctAnswer": "A",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:143d87b2682e",
+    "originalNumber": 1,
+    "sourceRow": 34,
+    "type": "single",
+    "stem": "对比磁路和电路，磁路中的磁感应强度相当于电路中的(  )。",
+    "options": {
+      "A": "电流",
+      "B": "电动势",
+      "C": "电流密度",
+      "D": "电压"
+    },
+    "correctAnswer": "C",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:b1c752943d14",
+    "originalNumber": 1,
+    "sourceRow": 35,
+    "type": "single",
+    "stem": "现场检修变压器有载分接开关，应选在无尘土飞扬及其他污染的（  ）时进行，施工环境清洁。",
+    "options": {
+      "A": "阴天",
+      "B": "雨天",
+      "C": "雪天",
+      "D": "晴天"
+    },
+    "correctAnswer": "D",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:46783a434a0e",
+    "originalNumber": 1,
+    "sourceRow": 36,
+    "type": "single",
+    "stem": "油浸式互感器的油位指示器应采用(  )。",
+    "options": {
+      "A": "绝缘材料",
+      "B": "耐高温材料",
+      "C": "耐腐蚀材料",
+      "D": "荧光材料"
+    },
+    "correctAnswer": "D",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:bebb2ad44e04",
+    "originalNumber": 1,
+    "sourceRow": 37,
+    "type": "single",
+    "stem": "金属氧化物避雷器本体巡视的要点中规定复合外套及瓷外套表面无(  )、烧伤痕迹。",
+    "options": {
+      "A": "放电",
+      "B": "锈蚀",
+      "C": "脏污",
+      "D": "变形"
+    },
+    "correctAnswer": "A",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:bb3b5ff0fd08",
+    "originalNumber": 1,
+    "sourceRow": 38,
+    "type": "single",
+    "stem": "胶囊式储油柜安装前应检查胶囊应无(  )现象，密封性能良好。",
+    "options": {
+      "A": "老化开裂",
+      "B": "变形",
+      "C": "渗漏",
+      "D": "变色"
+    },
+    "correctAnswer": "A",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:d481b523e9a9",
+    "originalNumber": 2,
+    "sourceRow": 39,
+    "type": "single",
+    "stem": "MR公司的M型有载分接开关是切换开关和选择开关分离的有载分接开关，开关为(  )电阻式。",
+    "options": {
+      "A": "双",
+      "B": "单",
+      "C": "三",
+      "D": "四"
+    },
+    "correctAnswer": "A",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:7029ec919f95",
+    "originalNumber": 2,
+    "sourceRow": 40,
+    "type": "single",
+    "stem": "变压器负载试验时，变压器的二次绕组短路，一次绕组分头应放在(  )位置。",
+    "options": {
+      "A": "最大",
+      "B": "额定",
+      "C": "最小",
+      "D": "任意"
+    },
+    "correctAnswer": "B",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:184af6c95aea",
+    "originalNumber": 2,
+    "sourceRow": 41,
+    "type": "single",
+    "stem": "变压器绕组的感应电动势E，频率f，绕组匝数N，磁通F和幅值Φm的关系式是(  )。",
+    "options": {
+      "A": "E＝4.44fNΦm",
+      "B": "E＝2.22fNΦm",
+      "C": "E＝4.44fNΦ",
+      "D": "E＝fNΦm"
+    },
+    "correctAnswer": "A",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:d7b556e1002a",
+    "originalNumber": 2,
+    "sourceRow": 42,
+    "type": "single",
+    "stem": "当雷电波传播到变压器绕组时，传播端部相邻两匝间的电位差比运行时工频电压作用下(  )。",
+    "options": {
+      "A": "小",
+      "B": "差不多",
+      "C": "大很多",
+      "D": "不变"
+    },
+    "correctAnswer": "C",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:a43554c519fd",
+    "originalNumber": 2,
+    "sourceRow": 43,
+    "type": "single",
+    "stem": "固体介质的沿面放电是指沿固体介质表面的气体发生放电，沿面闪络是指沿面放电贯穿两电极间，介质所处电场越均匀，沿面放电电压(  )。",
+    "options": {
+      "A": "越高",
+      "B": "越低",
+      "C": "越小",
+      "D": "为零"
+    },
+    "correctAnswer": "A",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:9c07d2b02a4a",
+    "originalNumber": 3,
+    "sourceRow": 44,
+    "type": "single",
+    "stem": "变压器的绝缘电阻随温度的变化而变化，大约温度每变化10℃，绝缘电阻R60相差(  )倍。",
+    "options": {
+      "A": "2",
+      "B": "1",
+      "C": "3",
+      "D": "4"
+    },
+    "correctAnswer": "B",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:3b785ef40e2d",
+    "originalNumber": 3,
+    "sourceRow": 45,
+    "type": "single",
+    "stem": "变压器负载损耗测量，应施加相应的额定电流，受设备限制时，可以施加不小于相应额定电流的(  )。",
+    "options": {
+      "A": "25%；",
+      "B": "10%；",
+      "C": "50%；",
+      "D": "75%。"
+    },
+    "correctAnswer": "C",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:4abff583fba4",
+    "originalNumber": 3,
+    "sourceRow": 46,
+    "type": "single",
+    "stem": "充气运输的变压器运到现场后，必须密切监视气体压力，压力过低时要补干燥气体，现场放置时间超过(  )月应注油保存。",
+    "options": {
+      "A": "3",
+      "B": "4",
+      "C": "6",
+      "D": "12"
+    },
+    "correctAnswer": "A",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:aa484b84ee8c",
+    "originalNumber": 3,
+    "sourceRow": 47,
+    "type": "single",
+    "stem": "对电容型绝缘结构的电流互感器进行(  )时，不可能发现绝缘末屏引线在内部发生的断线或不稳定接地缺陷。",
+    "options": {
+      "A": "绕组主绝缘及末屏绝缘的tanδ和绝缘电阻测量",
+      "B": "油中溶解气体色谱分析",
+      "C": "局部放电测量",
+      "D": "一次绕组直流电阻测量及变比检查试验"
+    },
+    "correctAnswer": "D",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:8750dad3fffa",
+    "originalNumber": 3,
+    "sourceRow": 48,
+    "type": "single",
+    "stem": "对于普通双绕组有载调压电力变压器，如果调压范围在10%及以下，其调压电路适合于采用(  )。",
+    "options": {
+      "A": "线性调压",
+      "B": "正反调压",
+      "C": "粗细调压",
+      "D": "单独调压器调压"
+    },
+    "correctAnswer": "A",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:85b61a0d77be",
+    "originalNumber": 3,
+    "sourceRow": 49,
+    "type": "single",
+    "stem": "接在电网中的变压器绝缘承受的大气过电压的幅值主要取决于(  )。",
+    "options": {
+      "A": "电网额定电压",
+      "B": "电网元件参数",
+      "C": "变压器本身容量",
+      "D": "雷电参数和防雷措施"
+    },
+    "correctAnswer": "D",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:3d3d56b6c8fd",
+    "originalNumber": 3,
+    "sourceRow": 50,
+    "type": "single",
+    "stem": "三相三柱式电力变压器铁芯磁路不对称，中柱励磁电流较小，这(  )。",
+    "options": {
+      "A": "将影响变压器的正常运行",
+      "B": "对变压器不会产生显著影响",
+      "C": "不会影响变压器空载试验数据",
+      "D": "不会影响变压器的电流大小"
+    },
+    "correctAnswer": "B",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:40448f45567f",
+    "originalNumber": 3,
+    "sourceRow": 51,
+    "type": "single",
+    "stem": "为防止出口及近区短路，10kV 的线路、变电站出口 (  )公里内宜考虑采用绝缘导线。",
+    "options": {
+      "A": "1",
+      "B": "2",
+      "C": "3",
+      "D": "4"
+    },
+    "correctAnswer": "B",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:09c1778280c9",
+    "originalNumber": 3,
+    "sourceRow": 52,
+    "type": "single",
+    "stem": "吸湿器安装后，应保证呼吸顺畅且油杯内有可见气泡。寒冷地区的冬季，变压器本体及有载分接开关吸湿器硅胶受潮达到2/3时，应及时进行更换，避免因结冰融化导致变压器(  )。",
+    "options": {
+      "A": "瓦斯动作",
+      "B": "轻瓦斯误动作",
+      "C": "重瓦斯动作",
+      "D": "跳闸"
+    },
+    "correctAnswer": "C",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:ef99cd4baed3",
+    "originalNumber": 3,
+    "sourceRow": 53,
+    "type": "single",
+    "stem": "油量在2500kg及以上的变压器与油量在600kg及以上的充油电气设备之间，其防火距离不应小于(  )。",
+    "options": {
+      "A": "3米",
+      "B": "10米",
+      "C": "5米",
+      "D": "8米"
+    },
+    "correctAnswer": "C",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:06674cd8c246",
+    "originalNumber": 3,
+    "sourceRow": 54,
+    "type": "single",
+    "stem": "中性点不接地的10kV系统,当C相断线接地时,10kV系统中性点电压是多少(  )。",
+    "options": {
+      "A": "6kV",
+      "B": "10kV",
+      "C": "0kV",
+      "D": "17kV"
+    },
+    "correctAnswer": "A",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:92a115317b78",
+    "originalNumber": 3,
+    "sourceRow": 55,
+    "type": "single",
+    "stem": "并联电容器安装及拆除工序风险等级属于(  )",
+    "options": {
+      "A": "高",
+      "B": "中",
+      "C": "低",
+      "D": "中低"
+    },
+    "correctAnswer": "A",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:1dbb60d5a4b8",
+    "originalNumber": 3,
+    "sourceRow": 56,
+    "type": "single",
+    "stem": "新充油电气设备投入运行后，此时已充入的油称为“（     ）变压器油”。",
+    "options": {
+      "A": "运行中",
+      "B": "新",
+      "C": "运行前",
+      "D": "巳分解"
+    },
+    "correctAnswer": "A",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:10773b5d3a9d",
+    "originalNumber": 3,
+    "sourceRow": 57,
+    "type": "single",
+    "stem": "变压器本体保护宜采用就地跳闸方式，即将变压器本体保护通过两个较大启动功率中间继电器的两副触点分别直接接入断路器的(  )个跳闸回路。",
+    "options": {
+      "A": "1",
+      "B": "2",
+      "C": "3",
+      "D": "4"
+    },
+    "correctAnswer": "B",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:0dc4cbfb116b",
+    "originalNumber": 3,
+    "sourceRow": 58,
+    "type": "single",
+    "stem": "铁芯、夹件分别引出接地的变压器，应将接地引线引至(   )，以便在运行时监测接地线中是否有环流，当运行中环流异常变化时，应尽快查明原因，严重时应采取措施及时处理。",
+    "options": {
+      "A": "油箱顶部",
+      "B": "油箱中部",
+      "C": "下部汇流管",
+      "D": "便于测量的适当位置"
+    },
+    "correctAnswer": "D",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:600310e5c484",
+    "originalNumber": 3,
+    "sourceRow": 59,
+    "type": "single",
+    "stem": "电容器组投切试验验收每次投切时间隔必须(  )分钟以上。",
+    "options": {
+      "A": "2",
+      "B": "3",
+      "C": "5",
+      "D": "10"
+    },
+    "correctAnswer": "C",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:f22afede6ef2",
+    "originalNumber": 4,
+    "sourceRow": 60,
+    "type": "single",
+    "stem": "变压器空载合闸电流之所以很大是由于变压器(  )现象引起的。",
+    "options": {
+      "A": "铜损耗",
+      "B": "涡流",
+      "C": "无负载",
+      "D": "铁心饱和"
+    },
+    "correctAnswer": "D",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:407401d9db7f",
+    "originalNumber": 4,
+    "sourceRow": 61,
+    "type": "single",
+    "stem": "变压器油的酸价（酸值）随使用时间的增长而(  )。",
+    "options": {
+      "A": "不变",
+      "B": "增高",
+      "C": "下降",
+      "D": "减小"
+    },
+    "correctAnswer": "B",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:9dec264a7638",
+    "originalNumber": 4,
+    "sourceRow": 62,
+    "type": "single",
+    "stem": "电力变压器铁心用热轧硅钢片制造时，磁通密度应选择1.4～1.5T；用冷轧钢片制造时，磁通密度应选择(  )。",
+    "options": {
+      "A": "1.4～1.5T",
+      "B": "1.6～1.7T",
+      "C": "1.39～1.45T",
+      "D": "1.2～1.3T"
+    },
+    "correctAnswer": "B",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:DQSY-0539",
+    "originalNumber": 1,
+    "sourceRow": 63,
+    "type": "single",
+    "stem": "避雷器顶端加装均压环主要作用是（    ）。",
+    "options": {
+      "A": "均匀电场分布",
+      "B": "改善分布电压",
+      "C": "平衡机械力",
+      "D": "美观"
+    },
+    "correctAnswer": "B",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:DQSY-0614",
+    "originalNumber": 1,
+    "sourceRow": 64,
+    "type": "single",
+    "stem": "变电站接地网的接地电阻大小与（）无关。",
+    "options": {
+      "A": "土壤电阻率",
+      "B": "接地网面积",
+      "C": "站内设备数量",
+      "D": "接地体尺寸"
+    },
+    "correctAnswer": "C",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:DQSY-1050",
+    "originalNumber": 1,
+    "sourceRow": 65,
+    "type": "single",
+    "stem": "电流表、电流互感器及其他测量仪表的接线和拆卸，需要断开(____)者，应将此回路所连接的设备和仪器全部停电后，始能进行。",
+    "options": {
+      "A": "低压回路",
+      "B": "高压回路",
+      "C": "控制回路",
+      "D": "二次回路"
+    },
+    "correctAnswer": "B",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:DQSY-1389",
+    "originalNumber": 1,
+    "sourceRow": 66,
+    "type": "single",
+    "stem": "根据《国家电网公司变电检测管理规定第44分册：接地引下线导通测试细则》，接地引下线导通测试值在50mΩ以下的设备，初步判断为（）。",
+    "options": {
+      "A": "设备状况良好",
+      "B": "设备状况尚可",
+      "C": "设备状况不佳",
+      "D": "与主地网未连接，应尽快检查处理"
+    },
+    "correctAnswer": "A",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:DQSY-1913",
+    "originalNumber": 1,
+    "sourceRow": 67,
+    "type": "single",
+    "stem": "使用携带型仪器在高压回路上进行工作，至少由两人进行。需要高压设备停电或做安全措施的，应填用变电站（发电厂）(____)。",
+    "options": {
+      "A": "带电作业工作票",
+      "B": "第一种工作票",
+      "C": "第二种工作票",
+      "D": "电力电缆工作票"
+    },
+    "correctAnswer": "B",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:DQSY-2843",
+    "originalNumber": 1,
+    "sourceRow": 68,
+    "type": "single",
+    "stem": "铁磁材料在反复磁化过程中，磁通密度B的变化始终落后于磁场强度H的变化，这种现象称为（ ）。",
+    "options": {
+      "A": "磁滞",
+      "B": "磁化",
+      "C": "剩磁",
+      "D": "磁阻"
+    },
+    "correctAnswer": "A",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:DQSY-0292",
+    "originalNumber": 3,
+    "sourceRow": 69,
+    "type": "single",
+    "stem": "110（66）kV-220kV变压器出厂及交接验收时，要求提供被测绕组对地及绕组间介质损耗因数和电容量的（）。",
+    "options": {
+      "A": "设计值",
+      "B": "计算值",
+      "C": "实测值",
+      "D": "额定值"
+    },
+    "correctAnswer": "C",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:DQSY-1596",
+    "originalNumber": 3,
+    "sourceRow": 70,
+    "type": "single",
+    "stem": "接地引下线与电气设备的连接可用螺栓或者焊接，用螺栓连接时应设防松螺帽或防松垫片，焊接应采用（），牢固无虚焊，搭接长度符合规定。",
+    "options": {
+      "A": "缝焊",
+      "B": "点焊",
+      "C": "搭接焊",
+      "D": "对焊"
+    },
+    "correctAnswer": "C",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:DQSY-0439",
+    "originalNumber": 3,
+    "sourceRow": 71,
+    "type": "single",
+    "stem": "SF6断路器SF6气体分解物20℃正常值为(____)",
+    "options": {
+      "A": "SO2≤4且H2S≤4",
+      "B": "SO2≤3且H2S≤3",
+      "C": ";",
+      "D": "SO2≤1且H2S≤1 SO2≤2且H2S≤2"
+    },
+    "correctAnswer": "C",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:DQSY-1939",
+    "originalNumber": 3,
+    "sourceRow": 72,
+    "type": "single",
+    "stem": "特高频检测时应与设备带电部位保持足够的安全距离，并避开设备（）。",
+    "options": {
+      "A": "密度继电器",
+      "B": "带电部位",
+      "C": "防爆口或压力释放口",
+      "D": "气体管路"
+    },
+    "correctAnswer": "C",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:DQSY-0157",
+    "originalNumber": 3,
+    "sourceRow": 73,
+    "type": "single",
+    "stem": "《变电检测管理规定第36分册主回路电阻测量细则》：在进行主回路电阻测量时，待试主回路应处于（ ）状态",
+    "options": {
+      "A": "热备用",
+      "B": "闭合导通",
+      "C": "运行",
+      "D": "冷备用"
+    },
+    "correctAnswer": "B",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:DQSY-0007",
+    "originalNumber": 3,
+    "sourceRow": 74,
+    "type": "single",
+    "stem": "超声波局部放电检测设备的测试点宜在（ ）及第1次测试时进行标注,以便今后的测试及比较。",
+    "options": {
+      "A": "出厂",
+      "B": "交接",
+      "C": "例行",
+      "D": "各个阶段"
+    },
+    "correctAnswer": "A",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:DQSY-0773",
+    "originalNumber": 3,
+    "sourceRow": 75,
+    "type": "single",
+    "stem": "采用电解法进行SF6湿度检测时，气样流经分子筛或五氧化二磷干燥器后导入仪器，并按规定的流量吹洗（同时电解）至达到（）的数值，即为仪器的本底值（通常可达5μL/L以下）。",
+    "options": {
+      "A": "低而稳定",
+      "B": "高而变化",
+      "C": "低而变化",
+      "D": "高而稳定"
+    },
+    "correctAnswer": "A",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:DQSY-2482",
+    "originalNumber": 3,
+    "sourceRow": 76,
+    "type": "single",
+    "stem": "直流偏磁水平测量在检测数据分析与处理时，将直流偏磁电流测量数据与（）相比较，结合铁心结构等信息综合判断直流偏磁电流对变压器的影响。",
+    "options": {
+      "A": "制造厂给定值",
+      "B": "交接试验值",
+      "C": "厂家保证值",
+      "D": "出厂值"
+    },
+    "correctAnswer": "C",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:DQSY-1094",
+    "originalNumber": 3,
+    "sourceRow": 77,
+    "type": "single",
+    "stem": "电容器电容量测量,单台电容器电容量与额定值的相对偏差应在-5%~10%之间，且初值差不超过（___）。",
+    "options": {
+      "A": "正负5%",
+      "B": "正负10%",
+      "C": "正负15%",
+      "D": "正负20%"
+    },
+    "correctAnswer": "A",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:6551bd9d796b",
+    "originalNumber": 1,
+    "sourceRow": 78,
+    "type": "judgment",
+    "stem": "例行检查是指定期在现场对设备进行的状态检查，含各种简单保养和维修。",
+    "options": {
+      "A": "正确",
+      "B": "错误"
+    },
+    "correctAnswer": "A",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:D0305L6613",
+    "originalNumber": 1,
+    "sourceRow": 79,
+    "type": "judgment",
+    "stem": "高压开关柜柜体检修维护时应检查各电气连接部分可靠、无过热变色变形等现象，各闭锁装置正常并涂抹凡士林。",
+    "options": {
+      "A": "正确",
+      "B": "错误"
+    },
+    "correctAnswer": "A",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:D0305L6615",
+    "originalNumber": 1,
+    "sourceRow": 80,
+    "type": "judgment",
+    "stem": "开关柜及电缆管道安装完后，应作好封堵。柜门密封完好，可能结冰的地区还应有防止管内积水结冰的措施。",
+    "options": {
+      "A": "正确",
+      "B": "错误"
+    },
+    "correctAnswer": "A",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:cd84f1a8e987",
+    "originalNumber": 1,
+    "sourceRow": 81,
+    "type": "judgment",
+    "stem": "触电者神志不清，判断意识无，有心跳，但呼吸停止或极微弱时，应立即用仰头抬颏法，使气道开放，并对触电者施行心脏按压。",
+    "options": {
+      "A": "正确",
+      "B": "错误"
+    },
+    "correctAnswer": "B",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:567344e00633",
+    "originalNumber": 2,
+    "sourceRow": 82,
+    "type": "judgment",
+    "stem": "初值指能够代表状态量原始值的试验值，是指设备交接试验的测试值。",
+    "options": {
+      "A": "正确",
+      "B": "错误"
+    },
+    "correctAnswer": "B",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:6b45dd5c0ce6",
+    "originalNumber": 2,
+    "sourceRow": 83,
+    "type": "judgment",
+    "stem": "接地装置例行试验项目包括设备接地引下线导通检查和接地网接地阻抗测量。",
+    "options": {
+      "A": "正确",
+      "B": "错误"
+    },
+    "correctAnswer": "A",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:D0305L6496",
+    "originalNumber": 2,
+    "sourceRow": 84,
+    "type": "judgment",
+    "stem": "10kV真空断路器高压开关柜母线平直时，贯穿螺栓应由下向上穿，其余情况，母线应置于维护侧，螺栓长度宜露出螺母5～6个丝牙。",
+    "options": {
+      "A": "正确",
+      "B": "错误"
+    },
+    "correctAnswer": "B",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:D0305L6646",
+    "originalNumber": 2,
+    "sourceRow": 85,
+    "type": "judgment",
+    "stem": "开关柜防误连锁装置失灵是开关柜故障的重要原因之一，防误连锁失灵主要由机械连锁原因造成。",
+    "options": {
+      "A": "正确",
+      "B": "错误"
+    },
+    "correctAnswer": "B",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:e23233988832",
+    "originalNumber": 3,
+    "sourceRow": 86,
+    "type": "judgment",
+    "stem": "有警示值要求的状态量，若当前试验值超过警示值或接近警示值的趋势明显，可以结合停电进行试验。",
+    "options": {
+      "A": "正确",
+      "B": "错误"
+    },
+    "correctAnswer": "B",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:767f78bb4f8c",
+    "originalNumber": 3,
+    "sourceRow": 87,
+    "type": "judgment",
+    "stem": "压力释放装置进行检查时，一般要求开启压力与出厂值的偏差在±10%以内或符合设备技术文件要求",
+    "options": {
+      "A": "正确",
+      "B": "错误"
+    },
+    "correctAnswer": "A",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:9ddafe886543",
+    "originalNumber": 3,
+    "sourceRow": 88,
+    "type": "judgment",
+    "stem": "短路阻抗测试中，注意值为初值差不超过±3％。",
+    "options": {
+      "A": "正确",
+      "B": "错误"
+    },
+    "correctAnswer": "A",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:D0305L2D152Z",
+    "originalNumber": 3,
+    "sourceRow": 89,
+    "type": "judgment",
+    "stem": "高压开关柜安装后，调整手车与柜体间的接地触头是否接触紧密，当手车推入柜内时，其触头应比主触头先接触，拉出时应比主触头后断开。",
+    "options": {
+      "A": "正确",
+      "B": "错误"
+    },
+    "correctAnswer": "A",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:D0305L2D156N",
+    "originalNumber": 3,
+    "sourceRow": 90,
+    "type": "judgment",
+    "stem": "高压开关柜二次回路连接插件与开关设备应有可靠的机械连锁，当开关设备在工作位置时，插头可以拔出来。",
+    "options": {
+      "A": "正确",
+      "B": "错误"
+    },
+    "correctAnswer": "B",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:2c2160a8e9c7",
+    "originalNumber": 3,
+    "sourceRow": 91,
+    "type": "judgment",
+    "stem": "隔离开关分闸行程开关接线断线或松动接触不良是造成控制回路分闸部分故障的原因之一。",
+    "options": {
+      "A": "正确",
+      "B": "错误"
+    },
+    "correctAnswer": "A",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:e0a16e87f338",
+    "originalNumber": 3,
+    "sourceRow": 92,
+    "type": "judgment",
+    "stem": "断路器手车位置不对应、不到位，是导致接地开关不能正常分、合闸操作的主要原因之一。",
+    "options": {
+      "A": "正确",
+      "B": "错误"
+    },
+    "correctAnswer": "A",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:5de5bb159bc8",
+    "originalNumber": 3,
+    "sourceRow": 93,
+    "type": "judgment",
+    "stem": "依据反措要求，对双母线接线方式下间隔内一组母线侧隔离开关检修时，应将另一组母线侧隔离开关的电机电源及检修电源断开。",
+    "options": {
+      "A": "正确",
+      "B": "错误"
+    },
+    "correctAnswer": "B",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:19d073d27c14",
+    "originalNumber": 3,
+    "sourceRow": 94,
+    "type": "judgment",
+    "stem": "依据“五级五控”要求，对于因耐压、吊装、作业空间不满足等原因，必须扩大停电范围的陪停设备，且陪停设备本身无工作的，一并纳入分级中的作业范围。",
+    "options": {
+      "A": "正确",
+      "B": "错误"
+    },
+    "correctAnswer": "B",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:0693d30c63a8",
+    "originalNumber": 3,
+    "sourceRow": 95,
+    "type": "judgment",
+    "stem": "开关柜可研初设审查验收标准卡SF6充气柜三工位刀闸在接通、断开、接地三个位置，在完成每种预定切换功能位置时均应设置可靠地固定措施。",
+    "options": {
+      "A": "正确",
+      "B": "错误"
+    },
+    "correctAnswer": "A",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:1415cbdd4b1d",
+    "originalNumber": 3,
+    "sourceRow": 96,
+    "type": "judgment",
+    "stem": "避雷器、电压互感器等柜内设备经隔离开关（隔离手车）与母线相连，严禁与母线直接连接。开关柜的母线室、断路器室、电缆室相互串联。",
+    "options": {
+      "A": "正确",
+      "B": "错误"
+    },
+    "correctAnswer": "B",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:a99d7c853b3b",
+    "originalNumber": 3,
+    "sourceRow": 97,
+    "type": "judgment",
+    "stem": "断路器手车工作位置插入深度符合要求，手车开关静触头逐个检查，确保连接紧固并留有复检标记。",
+    "options": {
+      "A": "正确",
+      "B": "错误"
+    },
+    "correctAnswer": "A",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:e06648e5a3f6",
+    "originalNumber": 3,
+    "sourceRow": 98,
+    "type": "judgment",
+    "stem": "隔离开关整体更换时各绝缘子间安装时可用调节垫片校正其水平或垂直偏差，垫片不宜超过5片，总厚度不应超过10mm。",
+    "options": {
+      "A": "正确",
+      "B": "错误"
+    },
+    "correctAnswer": "B",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:f7b6f2f89076",
+    "originalNumber": 3,
+    "sourceRow": 99,
+    "type": "judgment",
+    "stem": "测量感抗电路中的电压后，必须先把万用表断开再关电源。",
+    "options": {
+      "A": "正确",
+      "B": "错误"
+    },
+    "correctAnswer": "A",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:6a88b8afdd8f",
+    "originalNumber": 3,
+    "sourceRow": 100,
+    "type": "judgment",
+    "stem": "对于未开展带电检测设备，检修周期不大于基准周期的1.4倍；未开展带电检测老旧设备（大于20年运龄），检修周期不小于基准周期。",
+    "options": {
+      "A": "正确",
+      "B": "错误"
+    },
+    "correctAnswer": "B",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:2c65a676dea8",
+    "originalNumber": 3,
+    "sourceRow": 101,
+    "type": "judgment",
+    "stem": "若操动机构（弹簧）低电压试验合闸脱扣器不满足在额定电压的90%～110%范围内可靠动作的要求，应开展C类检修，进行调整，必要时更换部件。",
+    "options": {
+      "A": "正确",
+      "B": "错误"
+    },
+    "correctAnswer": "B",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:998b84e8fe9b",
+    "originalNumber": 3,
+    "sourceRow": 102,
+    "type": "judgment",
+    "stem": "若开关柜断路器本体导电回路电阻超过出厂值的20%但小于50%,且不大于厂家规定值，应开展C类检修，检查分析原因，进行相应处理。",
+    "options": {
+      "A": "正确",
+      "B": "错误"
+    },
+    "correctAnswer": "B",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:da5bd3f4cca7",
+    "originalNumber": 3,
+    "sourceRow": 103,
+    "type": "judgment",
+    "stem": "按照2022年变电站一键顺控标准化改造方案，隔离开关位置“双确认”现场改造微动开关/磁感应传感器的安装位置应尽量靠近传动链首端，安装结构及布置应满足易安装、易维护、易拆卸的要求。",
+    "options": {
+      "A": "正确",
+      "B": "错误"
+    },
+    "correctAnswer": "B",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:359e1297600e",
+    "originalNumber": 4,
+    "sourceRow": 104,
+    "type": "judgment",
+    "stem": "GIS设备断路器隔室的SF6气体微水含量（20℃）不应超过500μL/L。",
+    "options": {
+      "A": "正确",
+      "B": "错误"
+    },
+    "correctAnswer": "B",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:D0305L6550",
+    "originalNumber": 4,
+    "sourceRow": 105,
+    "type": "judgment",
+    "stem": "配VD4－12型真空断路器高压开关柜小车底盘丝杠底座固定螺丝松动，可能会引起VD4真空断路器合闸线圈烧毁。",
+    "options": {
+      "A": "正确",
+      "B": "错误"
+    },
+    "correctAnswer": "A",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:D0305L6507",
+    "originalNumber": 4,
+    "sourceRow": 106,
+    "type": "judgment",
+    "stem": "金属封闭式高压开关柜的主回路的一切组件均安装在金属外壳内，外壳（含通风、排气口、作为外壳一部分的盖板及门）的防护等级应满足IP3X的要求；打开门后应满足IP1X的要求。",
+    "options": {
+      "A": "正确",
+      "B": "错误"
+    },
+    "correctAnswer": "B",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:09cf196b5fd6",
+    "originalNumber": 4,
+    "sourceRow": 107,
+    "type": "judgment",
+    "stem": "在系统运行方式和倒闸操作中，为避免出现电压互感器谐振，应用带断口电容的断路器投切带有电磁式电压互感器的空母线。",
+    "options": {
+      "A": "正确",
+      "B": "错误"
+    },
+    "correctAnswer": "B",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:7440c230f6e6",
+    "originalNumber": 1,
+    "sourceRow": 108,
+    "type": "judgment",
+    "stem": "磁路磁通Φm、磁阻Rm和磁动势F之间的关系是Φm＝F／Rm。",
+    "options": {
+      "A": "正确",
+      "B": "错误"
+    },
+    "correctAnswer": "A",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:158041e4882e",
+    "originalNumber": 1,
+    "sourceRow": 109,
+    "type": "judgment",
+    "stem": "描述磁场中各点磁场强弱及方向的物理量是磁感应强度，符号是B，单位是韦伯。",
+    "options": {
+      "A": "正确",
+      "B": "错误"
+    },
+    "correctAnswer": "B",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:5c4c02f9a28d",
+    "originalNumber": 1,
+    "sourceRow": 110,
+    "type": "judgment",
+    "stem": "气体继电器按动作原理不同，可分为两种结构，一是浮筒式气体继电器，二是挡板式气体继电器；按其接点形式不同，又有水银接点的气体继电器和干簧接点的气体继电器两种。",
+    "options": {
+      "A": "正确",
+      "B": "错误"
+    },
+    "correctAnswer": "A",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:e6e8d1c153cc",
+    "originalNumber": 1,
+    "sourceRow": 111,
+    "type": "judgment",
+    "stem": "在拧变压器油箱上的阀门螺丝时，为了保证密封性能，将螺丝拧得越紧越好。",
+    "options": {
+      "A": "正确",
+      "B": "错误"
+    },
+    "correctAnswer": "B",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:1ce801e97ca0",
+    "originalNumber": 1,
+    "sourceRow": 112,
+    "type": "judgment",
+    "stem": "避雷器检修工作过程中严禁攀爬避雷器、踩踏均压环。",
+    "options": {
+      "A": "正确",
+      "B": "错误"
+    },
+    "correctAnswer": "A",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:47a5e9f91de8",
+    "originalNumber": 1,
+    "sourceRow": 113,
+    "type": "judgment",
+    "stem": "更换计数器（在线监测装置）前，应将避雷器与计数器的连接线对地绝缘。",
+    "options": {
+      "A": "正确",
+      "B": "错误"
+    },
+    "correctAnswer": "B",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:b0894d3d570f",
+    "originalNumber": 1,
+    "sourceRow": 114,
+    "type": "judgment",
+    "stem": "当变压器有载调压开关动作次数或运行时间达到制造厂规定值时，应返厂检修。",
+    "options": {
+      "A": "正确",
+      "B": "错误"
+    },
+    "correctAnswer": "B",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:12e365c68365",
+    "originalNumber": 1,
+    "sourceRow": 115,
+    "type": "judgment",
+    "stem": "互感器可直接空气中注油，并满足大气注油的工艺要求，油量大小和注油速度应按制造厂规定进行。",
+    "options": {
+      "A": "正确",
+      "B": "错误"
+    },
+    "correctAnswer": "B",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:f368b10811cb",
+    "originalNumber": 2,
+    "sourceRow": 116,
+    "type": "judgment",
+    "stem": "消弧线圈检修策略要求油浸式接地变压器短路阻抗测量初值差超过±5%，开展B类检修，更换接地变压器。",
+    "options": {
+      "A": "正确",
+      "B": "错误"
+    },
+    "correctAnswer": "B",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:93f4a5c45545",
+    "originalNumber": 3,
+    "sourceRow": 117,
+    "type": "judgment",
+    "stem": "变压器接线组别不同而并联运行，将产生很大的环流，所以接线组别不同，绝对不能并联运行。",
+    "options": {
+      "A": "正确",
+      "B": "错误"
+    },
+    "correctAnswer": "A",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:250064c26f9d",
+    "originalNumber": 3,
+    "sourceRow": 118,
+    "type": "judgment",
+    "stem": "变压器中使用的是A级绝缘材料，运行中， 只要控制变压器的上层油温不超过A级绝缘材料的极限温度，就不影响变压器的使用寿命。",
+    "options": {
+      "A": "正确",
+      "B": "错误"
+    },
+    "correctAnswer": "B",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:d5fb5a907ecc",
+    "originalNumber": 3,
+    "sourceRow": 119,
+    "type": "judgment",
+    "stem": "如某变压器瓦斯继电器动作而跳闸，并经检验证明是可燃性气体所致时，则变压器可在短时间内再行强送一次，若强送不成，则应汇报上级领导派员来检查处理。",
+    "options": {
+      "A": "正确",
+      "B": "错误"
+    },
+    "correctAnswer": "B",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:8807fbb7d832",
+    "originalNumber": 3,
+    "sourceRow": 120,
+    "type": "judgment",
+    "stem": "总部管控中心对Ⅰ级、Ⅱ级检修开展远程督查，省公司管控中心对Ⅰ～Ⅲ级检修开展远程督查。",
+    "options": {
+      "A": "正确",
+      "B": "错误"
+    },
+    "correctAnswer": "A",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:1a646e4f596f",
+    "originalNumber": 3,
+    "sourceRow": 121,
+    "type": "judgment",
+    "stem": "SF6电压互感器补气时，若环境温度较低，液态SF6气体不易气化，可对气瓶加热（不能超过40℃），提高充气速度。",
+    "options": {
+      "A": "正确",
+      "B": "错误"
+    },
+    "correctAnswer": "A",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:10bca66e53a1",
+    "originalNumber": 3,
+    "sourceRow": 122,
+    "type": "judgment",
+    "stem": "根据《变压器油中溶解气体分析和判断导则》当气体含量低于注意值，但产气速率超过注意值，也应缩短检测周期。",
+    "options": {
+      "A": "正确",
+      "B": "错误"
+    },
+    "correctAnswer": "A",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:0e2f7be9db86",
+    "originalNumber": 3,
+    "sourceRow": 123,
+    "type": "judgment",
+    "stem": "变压器后备保护整定时间不应超过变压器短路承受能力承载短路电流的持续时间（2s）。",
+    "options": {
+      "A": "正确",
+      "B": "错误"
+    },
+    "correctAnswer": "A",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:f3fdd9fc323c",
+    "originalNumber": 3,
+    "sourceRow": 124,
+    "type": "judgment",
+    "stem": "新购有载分接开关的选择开关应有机械限位功能，束缚电阻应采用常接方式。新投或检修后的有载分接开关，不应对切换程序与时间进行测试。当开关动作次数或运行时间达到生产厂家规定值时，应按照生产厂家的检修规程进行检修。",
+    "options": {
+      "A": "正确",
+      "B": "错误"
+    },
+    "correctAnswer": "B",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:f7b001a63767",
+    "originalNumber": 3,
+    "sourceRow": 125,
+    "type": "judgment",
+    "stem": "中性点电容隔直装置旁路开关验收电子式旁路开关的切换时间应小于200μs。",
+    "options": {
+      "A": "正确",
+      "B": "错误"
+    },
+    "correctAnswer": "A",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:97abd08b4dce",
+    "originalNumber": 3,
+    "sourceRow": 126,
+    "type": "judgment",
+    "stem": "耦合电容器叠装时，应单节吊装，严禁叠加后吊装。",
+    "options": {
+      "A": "正确",
+      "B": "错误"
+    },
+    "correctAnswer": "A",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:6430499f2170",
+    "originalNumber": 3,
+    "sourceRow": 127,
+    "type": "judgment",
+    "stem": "金属氧化物避雷监测装置与避雷器如果采用硬导体连接，其表面应无变形、松动、烧伤，两端连接螺栓无松动、锈蚀，固定硬导体的绝缘支柱无松动、破损，无明显积污。",
+    "options": {
+      "A": "正确",
+      "B": "错误"
+    },
+    "correctAnswer": "A",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:2513ed0599fc",
+    "originalNumber": 3,
+    "sourceRow": 128,
+    "type": "judgment",
+    "stem": "电流互感器SF6气体压力异常的检修策略是开展D类检修，进行补气；必要时安排C类检修，进行密封性、密度继电器检查，根据检查结果做相应处理。",
+    "options": {
+      "A": "正确",
+      "B": "错误"
+    },
+    "correctAnswer": "A",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:3af9f47e2efa",
+    "originalNumber": 3,
+    "sourceRow": 129,
+    "type": "judgment",
+    "stem": "油浸式电流互感器整体更换，接地点连接牢固可靠；底座接地螺栓用两根接地引下线与地网不同网格可靠连接。接地引下线截面应满足安装地点短路电流的要求。",
+    "options": {
+      "A": "正确",
+      "B": "错误"
+    },
+    "correctAnswer": "A",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:d8bbd55d8540",
+    "originalNumber": 3,
+    "sourceRow": 130,
+    "type": "judgment",
+    "stem": "串补装置阻尼电阻值相同测量条件下，直流电阻的初始差超过5%时，应进行计算分析，必要时开展B类检修，更换阻尼电阻。",
+    "options": {
+      "A": "正确",
+      "B": "错误"
+    },
+    "correctAnswer": "A",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:ad206f12e6cb",
+    "originalNumber": 3,
+    "sourceRow": 131,
+    "type": "judgment",
+    "stem": "进行变压器直流偏磁水平测量时，测量仪器卡口口径应能钳住变压器铁心接地引下线，形成闭合回路。",
+    "options": {
+      "A": "正确",
+      "B": "错误"
+    },
+    "correctAnswer": "B",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:9bd39ec17ad5",
+    "originalNumber": 3,
+    "sourceRow": 132,
+    "type": "judgment",
+    "stem": "3~66kV 中性点不接地系统发生单相接地故障时，一次设备应能快速切除故障，从而降低人身触电风险。变电站 3~66kV 各段母线，因地制宜配置主动干预型消弧装置。",
+    "options": {
+      "A": "正确",
+      "B": "错误"
+    },
+    "correctAnswer": "A",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:8f5b85247a7e",
+    "originalNumber": 3,
+    "sourceRow": 133,
+    "type": "judgment",
+    "stem": "当起吊物离地1米时必须停吊检查，确认安全性，吊装中的吊物不得长期悬在空中。",
+    "options": {
+      "A": "正确",
+      "B": "错误"
+    },
+    "correctAnswer": "B",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:94e1421f57f6",
+    "originalNumber": 3,
+    "sourceRow": 134,
+    "type": "judgment",
+    "stem": "运行中的环氧浇注干式互感器外绝缘如有裂纹、沿面放电、局部变色、变形，应检查。",
+    "options": {
+      "A": "正确",
+      "B": "错误"
+    },
+    "correctAnswer": "B",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:be7bb1eb7393",
+    "originalNumber": 4,
+    "sourceRow": 135,
+    "type": "judgment",
+    "stem": "变压器的电流速断保护能瞬时切除变压器一侧次（指单侧电源的电源侧）引出线及部分绕组的故障，但不能保护变压器全部二次绕组及变压器二次侧主连接线上的短路故障。",
+    "options": {
+      "A": "正确",
+      "B": "错误"
+    },
+    "correctAnswer": "A",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:f91e691a8a4c",
+    "originalNumber": 4,
+    "sourceRow": 136,
+    "type": "judgment",
+    "stem": "110kV及以上电压等级电流互感器运输应安装三维冲撞记录仪（或振动子），卸货前、就位后两个节点应检查三维冲撞记录仪（振动子）的冲击值，运维单位应留存三维冲撞记录纸和押运记录的复印件。",
+    "options": {
+      "A": "正确",
+      "B": "错误"
+    },
+    "correctAnswer": "B",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:7785b71ca5a1",
+    "originalNumber": 4,
+    "sourceRow": 137,
+    "type": "judgment",
+    "stem": "并联电容器装置中电容器端子间或端子与汇流母线间的连接，应采用带绝缘护套的软铜线。",
+    "options": {
+      "A": "正确",
+      "B": "错误"
+    },
+    "correctAnswer": "A",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:DQSY-0556",
+    "originalNumber": 1,
+    "sourceRow": 138,
+    "type": "judgment",
+    "stem": "避雷器均压环在安装时应注意检查无划痕、毛刺及变形，宜在最低处打排水孔。",
+    "options": {
+      "A": "正确",
+      "B": "错误"
+    },
+    "correctAnswer": "A",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:DQSY-1014",
+    "originalNumber": 1,
+    "sourceRow": 139,
+    "type": "judgment",
+    "stem": "电缆绝缘的缺陷可分为集中性和分布性两大类。",
+    "options": {
+      "A": "正确",
+      "B": "错误"
+    },
+    "correctAnswer": "A",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:DQSY-1534",
+    "originalNumber": 1,
+    "sourceRow": 140,
+    "type": "judgment",
+    "stem": "合成绝缘子在绝缘良好和绝缘劣化的结合处出现局部过热，随着时间的延长，过热部位会移动。",
+    "options": {
+      "A": "正确",
+      "B": "错误"
+    },
+    "correctAnswer": "A",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:DQSY-1741",
+    "originalNumber": 1,
+    "sourceRow": 141,
+    "type": "judgment",
+    "stem": "绝缘子超声波探伤为带电检测，被检设备处于运行状态。",
+    "options": {
+      "A": "正确",
+      "B": "错误"
+    },
+    "correctAnswer": "B",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:DQSY-2101",
+    "originalNumber": 1,
+    "sourceRow": 142,
+    "type": "judgment",
+    "stem": "泄漏电流带电检测主要是测量避雷器的全电流和阻性电流基波有效值，根据这两个值的变化来判断避雷器内部是否受潮、金属氧化物阀片是否发生劣化等。",
+    "options": {
+      "A": "正确",
+      "B": "错误"
+    },
+    "correctAnswer": "B",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:DQSY-2395",
+    "originalNumber": 1,
+    "sourceRow": 143,
+    "type": "judgment",
+    "stem": "在开展避雷针验收时，测得其导通电阻为150mmΩ，接地电阻为10.5Ω，其它要求均满足要求，故判断该避雷针验收合格。",
+    "options": {
+      "A": "正确",
+      "B": "错误"
+    },
+    "correctAnswer": "B",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:DQSY-0821",
+    "originalNumber": 2,
+    "sourceRow": 144,
+    "type": "judgment",
+    "stem": "测量接地阻抗的直线法、夹角法、电位降法均属于电流-电压表三级法，其接线相同",
+    "options": {
+      "A": "正确",
+      "B": "错误"
+    },
+    "correctAnswer": "B",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:DQSY-0210",
+    "originalNumber": 3,
+    "sourceRow": 145,
+    "type": "judgment",
+    "stem": "《变电检测管理规定附录A》：变压器局部放电带电检测的方法包括哪几种？高频局部放电检测、超声波局部放电检测、特高频局部放电检测",
+    "options": {
+      "A": "正确",
+      "B": "错误"
+    },
+    "correctAnswer": "A",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:DQSY-0306",
+    "originalNumber": 3,
+    "sourceRow": 146,
+    "type": "judgment",
+    "stem": "110kV电压等级的绝缘油运行中的击穿电压满足≥30kV时认为合格",
+    "options": {
+      "A": "正确",
+      "B": "错误"
+    },
+    "correctAnswer": "B",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:DQSY-0433",
+    "originalNumber": 3,
+    "sourceRow": 147,
+    "type": "judgment",
+    "stem": "SF6 电磁式电流互感器一次绕组对二次绕组及外壳、各二次绕组间及其对外壳的绝缘电阻与出厂值比较，不应有显著变化",
+    "options": {
+      "A": "正确",
+      "B": "错误"
+    },
+    "correctAnswer": "A",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:DQSY-0453",
+    "originalNumber": 3,
+    "sourceRow": 148,
+    "type": "judgment",
+    "stem": "SF6气体分解产物检测过程中，可采用电化学检测方法、气体检测管检测法、气相色谱检测法、电解法。",
+    "options": {
+      "A": "正确",
+      "B": "错误"
+    },
+    "correctAnswer": "B",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:DQSY-0855",
+    "originalNumber": 3,
+    "sourceRow": 149,
+    "type": "judgment",
+    "stem": "超声波检测中对于电晕放电，毛刺一般在导体上，但壳体上的毛刺危害更大",
+    "options": {
+      "A": "正确",
+      "B": "错误"
+    },
+    "correctAnswer": "B",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:DQSY-1157",
+    "originalNumber": 3,
+    "sourceRow": 150,
+    "type": "judgment",
+    "stem": "电压互感器二次电缆如未加装固定头，应由内向外电缆孔洞封堵，保证良好的防水性能。",
+    "options": {
+      "A": "正确",
+      "B": "错误"
+    },
+    "correctAnswer": "A",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:DQSY-1210",
+    "originalNumber": 4,
+    "sourceRow": 151,
+    "type": "judgment",
+    "stem": "断路器设备交接试验验收时，110kVSF6断路器交接试验应进行合闸对地和断口间耐压试验。",
+    "options": {
+      "A": "正确",
+      "B": "错误"
+    },
+    "correctAnswer": "B",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:DQSY-1888",
+    "originalNumber": 4,
+    "sourceRow": 152,
+    "type": "judgment",
+    "stem": "三次谐波法是基于氧化锌避雷器的总阻性电流与阻性电流三次谐波在大小上存在一定函数关系，通过检测氧化锌避雷器三相总泄漏电流中阻性电流三次谐波分量来判断其总阻性电流的变化。",
+    "options": {
+      "A": "正确",
+      "B": "错误"
+    },
+    "correctAnswer": "A",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:ee5e8c6cf9fc",
+    "originalNumber": 1,
+    "sourceRow": 153,
+    "type": "multiple",
+    "stem": "开关柜各高压隔室均应设有(____)或(____)。",
+    "options": {
+      "A": "泄压通道",
+      "B": "压力释放装置",
+      "C": "温控器",
+      "D": "加热器"
+    },
+    "correctAnswer": "AB",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:614a7ab4991c",
+    "originalNumber": 1,
+    "sourceRow": 154,
+    "type": "multiple",
+    "stem": "新安装开关柜禁止使用绝缘隔板，即使母线加装(____)，也应满足空气绝缘净距离要求。",
+    "options": {
+      "A": "屏蔽线",
+      "B": "绝缘护套",
+      "C": "热缩绝缘材料",
+      "D": "挡板"
+    },
+    "correctAnswer": "BC",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:a2771fe925c4",
+    "originalNumber": 1,
+    "sourceRow": 155,
+    "type": "multiple",
+    "stem": "手车式、固定式开关柜电缆室巡视时，应检查电缆室应无异响、异味；(____)绝缘表面无凝露、破损、放电痕迹。",
+    "options": {
+      "A": "电缆终端头",
+      "B": "电流互感器",
+      "C": "避雷器",
+      "D": "电压互感器"
+    },
+    "correctAnswer": "ABCD",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:D0305L6539",
+    "originalNumber": 2,
+    "sourceRow": 156,
+    "type": "multiple",
+    "stem": "开关柜通过(____)实现“防止带电误合接地开关”的连锁功能。",
+    "options": {
+      "A": "断路器手车处于试验位置或移开时，接地开关才能合闸",
+      "B": "断路器手车在工作位置时，接地开关操动机构处的操作压板不能动作，接地开关无法合闸，可防止带电关合接地开关的误操作事故",
+      "C": "接地开关合闸后，手车不能从试验位置移至工作位置",
+      "D": "采用高压带电显示装置，防止带电关合接地开关"
+    },
+    "correctAnswer": "ABD",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:30f4a88e559e",
+    "originalNumber": 2,
+    "sourceRow": 157,
+    "type": "multiple",
+    "stem": "依据反措要求，认真落实安全生产各项组织措施和技术措施，(____)、经国家认证认可的、(____)安全工器具和防护用品。",
+    "options": {
+      "A": "配备充足的",
+      "B": "经国家认证认可的",
+      "C": "经质检机构检测合格",
+      "D": "试验合格的"
+    },
+    "correctAnswer": "AC",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:51f69db2e047",
+    "originalNumber": 2,
+    "sourceRow": 158,
+    "type": "multiple",
+    "stem": "依据“五级五控”要求，针对变电站内不停电工作和带电作业，各单位根据(____)等多个维度，结合生产现场实际情况开展风险辨识和定级，并制定相应的风险管控措施。",
+    "options": {
+      "A": "人身风险",
+      "B": "设备重要程度",
+      "C": "作业管控难度",
+      "D": "工艺技术难度"
+    },
+    "correctAnswer": "ABCD",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:D0305L2B084Z",
+    "originalNumber": 3,
+    "sourceRow": 159,
+    "type": "multiple",
+    "stem": "高压开关柜电气回路故障的主要类型有(____)。",
+    "options": {
+      "A": "不能电动合闸",
+      "B": "电缆故障",
+      "C": "不能电动分闸",
+      "D": "互感器故障",
+      "E": "不能储能"
+    },
+    "correctAnswer": "ACE",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:710bea0ed307",
+    "originalNumber": 3,
+    "sourceRow": 160,
+    "type": "multiple",
+    "stem": "依据变电安规，一级动火在首次动火时，各级审批人和动火工作票签发人均应到现场检查(____)后方可动火。",
+    "options": {
+      "A": "防火安全措施是否正确完备",
+      "B": "测定可燃气体的含量是否合格",
+      "C": "测定易燃液体的可燃蒸汽含量是否合格",
+      "D": "在监护下做明火试验确无问题"
+    },
+    "correctAnswer": "ABCD",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:5b5018c5ee34",
+    "originalNumber": 3,
+    "sourceRow": 161,
+    "type": "multiple",
+    "stem": "依据变电安规，纤维绳出现下列(____)情况者禁止使用。",
+    "options": {
+      "A": "松股",
+      "B": "散股",
+      "C": "严重磨损",
+      "D": "断股"
+    },
+    "correctAnswer": "ABCD",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:4498d0ff7e04",
+    "originalNumber": 3,
+    "sourceRow": 162,
+    "type": "multiple",
+    "stem": "隔离开关电动机构电机检修时，电机固定牢固，(____)等部位应做好标记，原拆原装。",
+    "options": {
+      "A": "联轴器",
+      "B": "垫片",
+      "C": "地角",
+      "D": "包装"
+    },
+    "correctAnswer": "ABC",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:37f60472e3c8",
+    "originalNumber": 3,
+    "sourceRow": 163,
+    "type": "multiple",
+    "stem": "开关柜断路器操动机构（电磁）二次回路绝缘电阻低于(____)值，需开展C类检修，必要时更换元件。",
+    "options": {
+      "A": "2MΩ",
+      "B": "3MΩ",
+      "C": "1MΩ"
+    },
+    "correctAnswer": "AC",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:856d3521f693",
+    "originalNumber": 4,
+    "sourceRow": 164,
+    "type": "multiple",
+    "stem": "依据输变电设备状态检修试验规程，关于家族性缺陷的说法，正确的是(____)。",
+    "options": {
+      "A": "家族性缺陷设备一定是同一厂家的设备",
+      "B": "家族性缺陷设备一定是同一批次的设备",
+      "C": "家族性缺陷可能由于结构设计不当引起",
+      "D": "家族性缺陷设备可能是不同类型的设备"
+    },
+    "correctAnswer": "CD",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:D0305L7554",
+    "originalNumber": 4,
+    "sourceRow": 165,
+    "type": "multiple",
+    "stem": "10kV真空断路器高压开关柜安装后的验收项目包括(____)。",
+    "options": {
+      "A": "设备安装水平度、垂直度在规定的合格范围内",
+      "B": "所有辅助设施安装完毕，功能正常",
+      "C": "柜门开闭良好，所有隔板、侧板、顶板、底板的螺栓齐全、紧固",
+      "D": "对照原理接线图仔细检查一次母线和二次控制操作线的接线是否正确、可靠、牢固，同时应用500V绝缘电阻表测试二次线的绝缘电阻，一般应大于2M"
+    },
+    "correctAnswer": "ABC",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:9fec342c63a0",
+    "originalNumber": 4,
+    "sourceRow": 166,
+    "type": "multiple",
+    "stem": "下列属于开关柜中间验收标准卡中开关柜验收开关柜闭锁逻辑要求的是(____)。",
+    "options": {
+      "A": "手车在工作位置/中间位置，接地刀闸不能合闸，机械闭锁可靠",
+      "B": "手车在中间位置，断路器不能合闸，电气及机械闭锁可靠",
+      "C": "断路器在合位，手车不能摇进/摇出，机械闭锁可靠",
+      "D": "接地刀闸在合位，手车不能摇进，机械闭锁可靠"
+    },
+    "correctAnswer": "ABCD",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:9d93026a00c0",
+    "originalNumber": 4,
+    "sourceRow": 167,
+    "type": "multiple",
+    "stem": "下列关于开关柜带电显示装置更换叙述正确的是(____)。",
+    "options": {
+      "A": "拆除时记录二次线标号",
+      "B": "新带电显示装置与原基础相符",
+      "C": "新带电显示装置安装按旧标号接线，接线牢固可靠，带电显示装置安装牢固",
+      "D": "校验带电显示装置正常，带电显示装置与柜体的联锁装置正常"
+    },
+    "correctAnswer": "ABCD",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:b4fad1d9c5b7",
+    "originalNumber": 1,
+    "sourceRow": 168,
+    "type": "multiple",
+    "stem": "变压器保护装置包括储油柜、安全气道、吸湿器和（  ）等。",
+    "options": {
+      "A": "气体继电器",
+      "B": "油箱",
+      "C": "油流速动继电器",
+      "D": "测温装置"
+    },
+    "correctAnswer": "ACD",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:f9811caf84cd",
+    "originalNumber": 1,
+    "sourceRow": 169,
+    "type": "multiple",
+    "stem": "变压器有载调压分接开关（  ）、（  ）后应进行切换特性试验。",
+    "options": {
+      "A": "交接",
+      "B": "吊检",
+      "C": "例行检修",
+      "D": "调档"
+    },
+    "correctAnswer": "AB",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:5c748cb7ef8b",
+    "originalNumber": 1,
+    "sourceRow": 170,
+    "type": "multiple",
+    "stem": "关于金属波纹储油柜检修的关键工艺质量控制描述正确的是（  ）。",
+    "options": {
+      "A": "通过观察金属隔膜膨胀情况，调整油位指示与之对应，确保指示清晰正确，无假油位现象",
+      "B": "更换后在限定体积时压力0.01MPa～0.03MPa，时间12h应无渗漏",
+      "C": "内油式需充压",
+      "D": "储油柜复装时保持连接法兰的平行和同心"
+    },
+    "correctAnswer": "AD",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:7aaa7ac3d71a",
+    "originalNumber": 1,
+    "sourceRow": 171,
+    "type": "multiple",
+    "stem": "进行冷却装置联动试验：主供、备供电源投切正常；在冷却器故障状态下备用冷却器应能正确启动；依次开启所有油泵，延时间隔应在30s以上，不应出现（  ）的误动。",
+    "options": {
+      "A": "气体继电器",
+      "B": "压力释放阀",
+      "C": "密度继电器",
+      "D": "温度计"
+    },
+    "correctAnswer": "AB",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:d97f805b8665",
+    "originalNumber": 3,
+    "sourceRow": 172,
+    "type": "multiple",
+    "stem": "（  ）电流互感器、（  ）电压互感器出现电容单元渗漏油情况时，应退出运行。",
+    "options": {
+      "A": "正立式",
+      "B": "倒立式",
+      "C": "电容式",
+      "D": "电磁式"
+    },
+    "correctAnswer": "BC",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:86bef73816e2",
+    "originalNumber": 3,
+    "sourceRow": 173,
+    "type": "multiple",
+    "stem": "变压器非电量保护装置包括（  ）、油流速动继电器。",
+    "options": {
+      "A": "温度计",
+      "B": "油位指示计",
+      "C": "压力释放阀",
+      "D": "气体继电器"
+    },
+    "correctAnswer": "ABCD",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:c442db5eef97",
+    "originalNumber": 3,
+    "sourceRow": 174,
+    "type": "multiple",
+    "stem": "避雷器泄漏电流指示值（  ）时，应开展D类检修。",
+    "options": {
+      "A": "交流泄漏电流指示值纵横比增大10%",
+      "B": "交流泄漏电流指示值纵横比增大20%",
+      "C": "交流泄漏电流指示值纵横比增大100%",
+      "D": "交流泄漏电流指示值异常大幅降低"
+    },
+    "correctAnswer": "BCD",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:4d5cede32fcf",
+    "originalNumber": 3,
+    "sourceRow": 175,
+    "type": "multiple",
+    "stem": "红外热成像检测发现电流互感器瓷套整体运行温度增高，且上部温升高于2K，应（  ）。",
+    "options": {
+      "A": "必要时开展A类检修",
+      "B": "必要时安排停电检查，根据检查结果进行相应处理",
+      "C": "必要时开展C类检修，进行处理",
+      "D": "加强D类检修，跟踪监测分析"
+    },
+    "correctAnswer": "BD",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:afa59b374fe8",
+    "originalNumber": 3,
+    "sourceRow": 176,
+    "type": "multiple",
+    "stem": "SF6电压互感器充气速率不宜过快，以气（  ）不结霜为宜。",
+    "options": {
+      "A": "瓶头",
+      "B": "减压阀",
+      "C": "充气管",
+      "D": "SF6气瓶"
+    },
+    "correctAnswer": "ABC",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:d09f5aa3423f",
+    "originalNumber": 3,
+    "sourceRow": 177,
+    "type": "multiple",
+    "stem": "D类检修项目包含（  ）金属部件防腐处理、箱体维护等不停电工作。",
+    "options": {
+      "A": "专业巡视",
+      "B": "带电水冲洗",
+      "C": "冷却系统部件更换工作",
+      "D": "辅助二次元器件更换$铁芯绝缘电阻测试"
+    },
+    "correctAnswer": "ABCD",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:1952cd15afce",
+    "originalNumber": 3,
+    "sourceRow": 178,
+    "type": "multiple",
+    "stem": "变压器C类检修周期设备符合哪些条件的，检修可以在周期调整后的基础上最多延迟1个年度（  ）。",
+    "options": {
+      "A": "巡视中未见可能危及该设备安全运行的任何异常",
+      "B": "带电检测（如有）显示设备状态良好",
+      "C": "上次试验与其前次（或交接）试验结果相比无明显差异",
+      "D": "上次检修以来，没有经受严重的不良工况"
+    },
+    "correctAnswer": "ABCD",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:83bec1317b3e",
+    "originalNumber": 3,
+    "sourceRow": 179,
+    "type": "multiple",
+    "stem": "变压器铁心检修时铁心与（  ）均应保持良好绝缘。",
+    "options": {
+      "A": "上下夹件",
+      "B": "方铁",
+      "C": "压板",
+      "D": "底脚板间"
+    },
+    "correctAnswer": "ABCD",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:aff7ee5a4de4",
+    "originalNumber": 4,
+    "sourceRow": 180,
+    "type": "multiple",
+    "stem": "MR有载分接开关定期检修包括（  ）、检查保护继电器、驱动轴、电机传动机构，检查油滤清器及电压调节器、更换切换开关油工作内容。",
+    "options": {
+      "A": "拆卸及重新安装切换开关",
+      "B": "检查并清洗切换开关油箱及部件，清洗切换开关小油枕",
+      "C": "测量触头磨损、测量过渡电阻、测量切换开关的动作顺序",
+      "D": "测量选择开关触头接触电阻"
+    },
+    "correctAnswer": "ABC",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:6b715d2e15d2",
+    "originalNumber": 4,
+    "sourceRow": 181,
+    "type": "multiple",
+    "stem": "变压器铁心多点接地，可能出现在（  ）部位。",
+    "options": {
+      "A": "变压器铁心与夹件间绝缘空隙内",
+      "B": "夹件绝缘处；器身下垫脚绝缘处；油箱底与铁心下轭铁间",
+      "C": "上铁轭夹件与钟罩间；钢压圈与铁心柱间；铁轭大螺杆的钢护套处",
+      "D": "铁心接地片与夹件间"
+    },
+    "correctAnswer": "ABC",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:40d023a555b6",
+    "originalNumber": 4,
+    "sourceRow": 182,
+    "type": "multiple",
+    "stem": "应用“三比值”法判断变压器内部故障时，应注意（  ）。",
+    "options": {
+      "A": "根据各组分含量达到注意值时即可用“三比值”法判断故障性质",
+      "B": "具体情况具体分析，不能死搬硬套",
+      "C": "应注意设备结构与运行情况",
+      "D": "特征气体的比值异常时应加强监视"
+    },
+    "correctAnswer": "BCD",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:DQSY-2100",
+    "originalNumber": 1,
+    "sourceRow": 183,
+    "type": "multiple",
+    "stem": "泄漏电流带电检测主要是测量避雷器的全电流和阻性电流基波峰值，根据这两个值的变化来判断避雷器内部是否（ ）、金属氧化物阀片是否发生（ ）等。",
+    "options": {
+      "A": "受潮",
+      "B": "老化",
+      "C": "脏污",
+      "D": "劣化"
+    },
+    "correctAnswer": "AD",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:DQSY-0562",
+    "originalNumber": 2,
+    "sourceRow": 184,
+    "type": "multiple",
+    "stem": "避雷器全电流测试时，电流取样方式有（  ）。",
+    "options": {
+      "A": "放电计数器短接法",
+      "B": "末屏电流法",
+      "C": "检修电源法",
+      "D": "钳形电流传感器法"
+    },
+    "correctAnswer": "AD",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:DQSY-1824",
+    "originalNumber": 2,
+    "sourceRow": 185,
+    "type": "multiple",
+    "stem": "母线电容电流检测结果使接地时通过故障点的(  )尽可能小，同时应保证电网正常运行和事故情况下中性点位移电压不应高于额定电压的(  )%。",
+    "options": {
+      "A": "残流",
+      "B": "15",
+      "C": "20",
+      "D": "残压"
+    },
+    "correctAnswer": "AB",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:DQSY-0069",
+    "originalNumber": 3,
+    "sourceRow": 186,
+    "type": "multiple",
+    "stem": "《变电检测管理规定》：标准作业卡的编制原则为（ ），可并行开展的任务或不是由同一小组人员完成的任务不宜编制为一张作业卡，避免标准作业卡繁杂冗长、不易执行。",
+    "options": {
+      "A": "文字简洁",
+      "B": "任务单一",
+      "C": "步骤清晰",
+      "D": "语句简练"
+    },
+    "correctAnswer": "BCD",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:DQSY-0846",
+    "originalNumber": 3,
+    "sourceRow": 187,
+    "type": "multiple",
+    "stem": "超声波检测，如果发现信号异常，则在该气室进行多点检测，延长检测时间不少于30s并记录多组数据进行（）。",
+    "options": {
+      "A": "信号对比",
+      "B": "幅值对比",
+      "C": "趋势分析",
+      "D": "诊断分析"
+    },
+    "correctAnswer": "BC",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:DQSY-0962",
+    "originalNumber": 3,
+    "sourceRow": 188,
+    "type": "multiple",
+    "stem": "当怀疑避雷器泄漏电流存在异常时，应排除各种因素的干扰,并结合(   )进行综合分析判断，必要时应开展停电诊断试验。",
+    "options": {
+      "A": "红外精确测温",
+      "B": "超声波测试",
+      "C": "高频局放测试",
+      "D": "超高频局放测试"
+    },
+    "correctAnswer": "AC",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:DQSY-1097",
+    "originalNumber": 3,
+    "sourceRow": 189,
+    "type": "multiple",
+    "stem": "电容器电容量测量方法包括（  ）",
+    "options": {
+      "A": "末端加压法",
+      "B": "电压电流表法",
+      "C": "电容电感测试仪法",
+      "D": "回路法"
+    },
+    "correctAnswer": "BC",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:DQSY-1800",
+    "originalNumber": 3,
+    "sourceRow": 190,
+    "type": "multiple",
+    "stem": "露点法测量SF6气体湿度，测量时缓慢开启调节阀，仔细调节气体（）。测量过程中保持测量流量稳定，并随时检测被测设备的气体压力，防止设备压力异常下降。",
+    "options": {
+      "A": "温度",
+      "B": "压力",
+      "C": "流速",
+      "D": "密度"
+    },
+    "correctAnswer": "BC",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:DQSY-0551",
+    "originalNumber": 4,
+    "sourceRow": 191,
+    "type": "multiple",
+    "stem": "避雷器工频参考电压试验说法正确的是（）。",
+    "options": {
+      "A": "试验过程中应无放电或击穿现象",
+      "B": "将测试数据与初始值或出厂试验值进行比较，当有明显降低时就应对避雷器加强监视",
+      "C": "66kV及以上的避雷器，工频参考电压比初值降低超过10%时，应查明原因，若确系老化或受潮造成的，宜退出运行。",
+      "D": "一般情况下，工频参考电压峰值与避雷器直流参考电压（UnmA）相等"
+    },
+    "correctAnswer": "ABCD",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:DQSY-0701",
+    "originalNumber": 4,
+    "sourceRow": 192,
+    "type": "multiple",
+    "stem": "变压器铁心接地电流检测结果应符合以下要求（    ）。",
+    "options": {
+      "A": "1000kV变压器：≤300mA（注意值）",
+      "B": "1000kV变压器：≤100mA（注意值）",
+      "C": "1000kV以下变压器：≤300mA（注意值）",
+      "D": "1000kV以下变压器：≤100mA（注意值）"
+    },
+    "correctAnswer": "AD",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:ea32642c45d3",
+    "originalNumber": "",
+    "sourceRow": 193,
+    "type": "single",
+    "stem": "当操作发生疑问时，应立即停止操作并向(     )报告。",
+    "options": {
+      "A": "值班调度员",
+      "B": "值班负责人",
+      "C": "发令人",
+      "D": "防误专责人"
+    },
+    "correctAnswer": "C",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:2b6c12a184f5",
+    "originalNumber": "",
+    "sourceRow": 194,
+    "type": "single",
+    "stem": "电容器喷射式高压熔断器熔断（不平衡保护动作），根据调控指令停电并做好措施，注意（ ）放电。",
+    "options": {
+      "A": "逐台",
+      "B": "逐个",
+      "C": "逐相",
+      "D": "逐次"
+    },
+    "correctAnswer": "A",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:57281b28f486",
+    "originalNumber": "",
+    "sourceRow": 195,
+    "type": "single",
+    "stem": "中型变压器指三相最大额定容量不超过（ ）MVA，单相最大额定容量不超过（ ）MVA的电力变压器。",
+    "options": {
+      "A": "80/26.7",
+      "B": "90/30",
+      "C": "100/33.3",
+      "D": "110/36.7"
+    },
+    "correctAnswer": "C",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:8e3094ee7000",
+    "originalNumber": "",
+    "sourceRow": 196,
+    "type": "single",
+    "stem": "发生小电流接地系统母线单相接地故障时，在故障母线未停电或故障点未找到的情况下，（ ）不得进入设备区。",
+    "options": {
+      "A": "检修人员",
+      "B": "检修或运维人员",
+      "C": "运维人员",
+      "D": "检修人员和运维人员"
+    },
+    "correctAnswer": "C",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:0fdd830fae9c",
+    "originalNumber": "",
+    "sourceRow": 197,
+    "type": "single",
+    "stem": "330kV～500kV变压器铁心、夹件接地电流测试的周期为（ ）。",
+    "options": {
+      "A": "每月至少一次",
+      "B": "每三个月至少一次",
+      "C": "每六个月至少一次",
+      "D": "每一年至少一次"
+    },
+    "correctAnswer": "B",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:43face1d25bd",
+    "originalNumber": "",
+    "sourceRow": 198,
+    "type": "single",
+    "stem": "二次设备屏柜及屏柜上装置、压板、切换端子、控制开关、信号指示等的（   ）应规范，与运行规程和典型操作票一致。",
+    "options": {
+      "A": "命名和标识",
+      "B": "命名",
+      "C": "标识",
+      "D": "命名或标识"
+    },
+    "correctAnswer": "A",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:380c2599f2c7",
+    "originalNumber": "",
+    "sourceRow": 199,
+    "type": "single",
+    "stem": "变压器过载时巡视，应（ ）检查并记录负载电流。",
+    "options": {
+      "A": "定期",
+      "B": "随时",
+      "C": "定时",
+      "D": "按专用运行规程要求"
+    },
+    "correctAnswer": "C",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:38e05c120b40",
+    "originalNumber": "",
+    "sourceRow": 200,
+    "type": "single",
+    "stem": "对于熔断器未安装于隔离手车上的，更换前应拉开电压互感器一次隔离开关，对熔断器两侧（ ）后进行更换。",
+    "options": {
+      "A": "验电并接地",
+      "B": "验电",
+      "C": "接地",
+      "D": "短路"
+    },
+    "correctAnswer": "A",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:4c3d4181477a",
+    "originalNumber": "",
+    "sourceRow": 201,
+    "type": "single",
+    "stem": "110kV及以上中性点有效接地系统中投运或停运变压器的操作，中性点应（ ）。",
+    "options": {
+      "A": "先接地",
+      "B": "后接地",
+      "C": "不接地",
+      "D": "拉开"
+    },
+    "correctAnswer": "A",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:61f047363718",
+    "originalNumber": "",
+    "sourceRow": 202,
+    "type": "single",
+    "stem": "母线短路失压，可按照（ ）指令处理试送母线。线路对侧有电源时应由线路对侧电源对故障母线试送电。",
+    "options": {
+      "A": "运维负责人",
+      "B": "当值负责人",
+      "C": "值班调控人员",
+      "D": "工区领导"
+    },
+    "correctAnswer": "C",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:375f461e8272",
+    "originalNumber": "",
+    "sourceRow": 203,
+    "type": "single",
+    "stem": "三绕组降压变压器停电操作时，按照（ ）的操作顺序进行；变压器送电时操作顺序相反。",
+    "options": {
+      "A": "低压侧、中压侧、高压侧",
+      "B": "中压侧、低压侧、高压侧",
+      "C": "高压侧、中压侧、低压侧",
+      "D": "中压侧、高压侧、低压侧"
+    },
+    "correctAnswer": "A",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:16205e5e6780",
+    "originalNumber": "",
+    "sourceRow": 204,
+    "type": "single",
+    "stem": "变压器本体（ ）设置油面过高和过低信号，有载调压开关（ ）设置油面过高和过低信号。",
+    "options": {
+      "A": "应，应",
+      "B": "应，宜",
+      "C": "宜、应",
+      "D": "宜、宜"
+    },
+    "correctAnswer": "B",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:f98c3390c701",
+    "originalNumber": "",
+    "sourceRow": 205,
+    "type": "single",
+    "stem": "跌落式熔断器更换时，下面说法错误的为（ ）。",
+    "options": {
+      "A": "跌落式熔断器更换时，先拉中间相，后拉边相",
+      "B": "如有风时先拉背风的边相，后拉迎风的边相",
+      "C": "更换完后送电时，先送中间相，后送边相",
+      "D": "更换完后送电时，先送边相，后送中间相"
+    },
+    "correctAnswer": "C",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:857639337c41",
+    "originalNumber": "",
+    "sourceRow": 206,
+    "type": "single",
+    "stem": "开关柜内手车开关拉出后，隔离带电部位的挡板封闭后禁止开启，并设置“（ ）”的标示牌。",
+    "options": {
+      "A": "止步，高压危险！",
+      "B": "禁止合闸，有人工作。",
+      "C": "禁止分闸",
+      "D": "在此工作"
+    },
+    "correctAnswer": "A",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:84bcecac9b50",
+    "originalNumber": "",
+    "sourceRow": 207,
+    "type": "single",
+    "stem": "变电站应配置与实际相符的组合电器气室分隔图，标明气室分隔情况、气室编号，汇控柜上有本间隔的（ ）。",
+    "options": {
+      "A": "分隔示意图",
+      "B": "双重编号",
+      "C": "设备铭牌",
+      "D": "主接线示意图"
+    },
+    "correctAnswer": "D",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:615ea486aa3c",
+    "originalNumber": "",
+    "sourceRow": 208,
+    "type": "single",
+    "stem": "油浸式电流互感器瓷套等整体温升增大、且上部温度偏高，温差为（ ），可判断为内部绝缘降低，应立即汇报值班调控人员申请停运处理。",
+    "options": {
+      "A": "1-2K",
+      "B": "2-3K",
+      "C": "1-3K",
+      "D": "3-4K"
+    },
+    "correctAnswer": "B",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:f2a933666c97",
+    "originalNumber": "",
+    "sourceRow": 209,
+    "type": "single",
+    "stem": "并联电容器组运维细则中，电容器围栏应设置（ ），防止形成环流，造成围栏发热。",
+    "options": {
+      "A": "接地",
+      "B": "放电线圈",
+      "C": "连接点",
+      "D": "断开点"
+    },
+    "correctAnswer": "D",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:a8cad969890d",
+    "originalNumber": "",
+    "sourceRow": 210,
+    "type": "single",
+    "stem": "备自投装置闭锁功能应完善，确保不发生备用电源自投到故障元件上、造成事故扩大，备自投装置母线失压启动延时应（ ）最长的外部故障切除时间。",
+    "options": {
+      "A": "大于",
+      "B": "小于",
+      "C": "等于",
+      "D": "不小于"
+    },
+    "correctAnswer": "A",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:55f9647e3a70",
+    "originalNumber": "",
+    "sourceRow": 211,
+    "type": "single",
+    "stem": "若遇危及人身、电网和设备安全等紧急情况需要解锁操作，可由（   ）下令紧急使用解锁工具（钥匙），解锁工具（钥匙）使用后应及时填写相关记录。",
+    "options": {
+      "A": "变电运维班负责人",
+      "B": "发电厂当值值长",
+      "C": "变电运维班当值负责人或发电厂当值值长",
+      "D": "变电运维班当值负责人"
+    },
+    "correctAnswer": "C",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:7738d03d4e81",
+    "originalNumber": "",
+    "sourceRow": 212,
+    "type": "single",
+    "stem": "暂态地电压局部放电测试现场出现明显异常情况时（ ），应立即停止测试工作并撤离现场。",
+    "options": {
+      "A": "如异音、电压波动等",
+      "B": "如异音、系统接地等",
+      "C": "如电压波动、系统接地等",
+      "D": "如异音、电压波动、系统接地等"
+    },
+    "correctAnswer": "D",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:40c7a03d97d2",
+    "originalNumber": "",
+    "sourceRow": 213,
+    "type": "single",
+    "stem": "蓄电池放电后对电池进行均衡充电试验，检查充电机的（ ）和均充电压值。",
+    "options": {
+      "A": "恒流值",
+      "B": "浮充电流值",
+      "C": "限流值",
+      "D": "输出电流值"
+    },
+    "correctAnswer": "C",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:a6eec0b028b2",
+    "originalNumber": "",
+    "sourceRow": 214,
+    "type": "single",
+    "stem": "为防止串联谐振过电压烧损电压互感器，倒闸操作时，不宜使用带断口（ ）的断路器投切带电磁式电压互感器的空母线。",
+    "options": {
+      "A": "电阻",
+      "B": "电容器",
+      "C": "电抗器",
+      "D": "避雷器"
+    },
+    "correctAnswer": "B",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:d24d440aa9ae",
+    "originalNumber": "",
+    "sourceRow": 215,
+    "type": "single",
+    "stem": "隔离开关电动操动机构操作电压应在额定电压的（ ）之间。",
+    "options": {
+      "A": "95%～110%",
+      "B": "85%～100%",
+      "C": "80%～110%",
+      "D": "85%～110%"
+    },
+    "correctAnswer": "D",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:d83572577e36",
+    "originalNumber": "",
+    "sourceRow": 216,
+    "type": "single",
+    "stem": "以下哪项不属于电流互感器二次回路开路的现象？",
+    "options": {
+      "A": "监控系统发出告警信息，相关电流、功率指示降低或为零。",
+      "B": "相关继电保护装置发出“TA断线”告警信息。",
+      "C": "本体发出较大噪声，开路处有放电现象。",
+      "D": "电度表反转。"
+    },
+    "correctAnswer": "D",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:7e1e58e5a5cb",
+    "originalNumber": "",
+    "sourceRow": 217,
+    "type": "single",
+    "stem": "常规变电站断路器保护告警信息，重合闸控制字整定出错属于（    ）",
+    "options": {
+      "A": "危急缺陷",
+      "B": "严重缺陷",
+      "C": "一般缺陷",
+      "D": "紧急缺陷"
+    },
+    "correctAnswer": "A",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:10a6b39cfea0",
+    "originalNumber": "",
+    "sourceRow": 218,
+    "type": "single",
+    "stem": "运维到位指各级变电运维人员应把（ ）作为运维阶段工作目标，严格执行各项运维细则，按规定开展巡视、操作、维护、检测、消缺工作，当好设备主人，把设备运维到最佳状态。",
+    "options": {
+      "A": "运维安全",
+      "B": "工作效率",
+      "C": "运维到位",
+      "D": "工作规范"
+    },
+    "correctAnswer": "C",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:d9c7bd389938",
+    "originalNumber": "",
+    "sourceRow": 219,
+    "type": "single",
+    "stem": "某日，运行人员在执行10kV工业线线路转检修任务时，线路停电前和停电后，线路的带电显示装置三相指示灯均点亮（线路实际已停电），该装置应按（ ）缺陷上报处理。",
+    "options": {
+      "A": "一般",
+      "B": "严重",
+      "C": "危急",
+      "D": "以上都不是"
+    },
+    "correctAnswer": "B",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:d5a98eddd234",
+    "originalNumber": "",
+    "sourceRow": 220,
+    "type": "single",
+    "stem": "变电站设备故障致使站用电源消失时，应根据（ ）指令倒换运行方式。",
+    "options": {
+      "A": "调控人员",
+      "B": "运维负责人",
+      "C": "运维值班长",
+      "D": "D变电站站长或运维班班长"
+    },
+    "correctAnswer": "A",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:6a635e2c994e",
+    "originalNumber": "",
+    "sourceRow": 221,
+    "type": "single",
+    "stem": "智能终端：一种智能组件。与一次设备采用（）连接，与保护、测控等二次设备采用光纤连接，实现对一次设备（如：断路器、刀闸、主变压器等）的测量、控制等功能。",
+    "options": {
+      "A": "光缆",
+      "B": "电缆",
+      "C": "光纤",
+      "D": "数据线"
+    },
+    "correctAnswer": "B",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:9d8684c4e9bf",
+    "originalNumber": "",
+    "sourceRow": 222,
+    "type": "single",
+    "stem": "接地开关的传动连杆及导电臂(管)上应按规定设置（ ）标识。",
+    "options": {
+      "A": "接地",
+      "B": "带电",
+      "C": "三角",
+      "D": "双重"
+    },
+    "correctAnswer": "A",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:7934743e722f",
+    "originalNumber": "",
+    "sourceRow": 223,
+    "type": "single",
+    "stem": "隔离开关支持瓷瓶、传动部件有严重损坏时，严禁（ ）该隔离开关。",
+    "options": {
+      "A": "操作",
+      "B": "拉开",
+      "C": "合上",
+      "D": "靠近"
+    },
+    "correctAnswer": "A",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:92a1e275a6fa",
+    "originalNumber": "",
+    "sourceRow": 224,
+    "type": "single",
+    "stem": "并联电容器组外熔断器的（ ）应不小于电容器额定电流的1.43倍选择，并不宜大于额定电流的1.55倍。",
+    "options": {
+      "A": "额定电流",
+      "B": "最大电流",
+      "C": "短路电流",
+      "D": "负载电流"
+    },
+    "correctAnswer": "A",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:6b0097454f2c",
+    "originalNumber": "",
+    "sourceRow": 225,
+    "type": "single",
+    "stem": "在进行开关柜（ ）时，应首先检查带电显示装置指示正常，证明其完好性。",
+    "options": {
+      "A": "送电操作",
+      "B": "维护",
+      "C": "带电检测",
+      "D": "停电操作"
+    },
+    "correctAnswer": "D",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:b97dd3209865",
+    "originalNumber": "",
+    "sourceRow": 226,
+    "type": "single",
+    "stem": "对中性点直接接地变压器，发生（ ）短路故障后，应检查变压器中性点成套装置、接地开关及接地引下线有无烧蚀、伤痕、断股。",
+    "options": {
+      "A": "对称",
+      "B": "不对称",
+      "C": "对称或不对称",
+      "D": "所有"
+    },
+    "correctAnswer": "B",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:098408feb6a1",
+    "originalNumber": "",
+    "sourceRow": 227,
+    "type": "single",
+    "stem": "断路器控制回路断线的处理原则：若断路器为两套控制回路时，其中一套控制回路断线时，在不影响保护可靠跳闸的情况下，该断路器（ ）继续运行。",
+    "options": {
+      "A": "不宜",
+      "B": "可以",
+      "C": "严禁",
+      "D": "不准"
+    },
+    "correctAnswer": "B",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:8270360ec8c8",
+    "originalNumber": "",
+    "sourceRow": 228,
+    "type": "single",
+    "stem": "应充分利用停电时间检查（ ）机械闭锁装置。",
+    "options": {
+      "A": "手车与接地开关、隔离开关与接地开关",
+      "B": "断路器机构与手车断路器、手车与接地开关、隔离开关与接地开关",
+      "C": "断路器机构与手车断路器、隔离开关与接地开关",
+      "D": "断路器机构与手车断路器、手车与接地开关"
+    },
+    "correctAnswer": "B",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:f9095560686b",
+    "originalNumber": "",
+    "sourceRow": 229,
+    "type": "single",
+    "stem": "正常运行时，干式站用变的绝缘系统温度为200℃，额定电流下的绕组平均温升限值为（ ）K。",
+    "options": {
+      "A": "100",
+      "B": "125",
+      "C": "135",
+      "D": "150"
+    },
+    "correctAnswer": "C",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:1597167eb569",
+    "originalNumber": "",
+    "sourceRow": 230,
+    "type": "single",
+    "stem": "油浸式电流互感器瓷套等整体温升增大、且上部温度偏高，温差为（ ）时，可判断为内部绝缘降低，应立即汇报值班调控人员申请停运处理。",
+    "options": {
+      "A": "1-2K",
+      "B": "2-3K",
+      "C": "0-1K",
+      "D": "1K"
+    },
+    "correctAnswer": "B",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:f26ec329a79a",
+    "originalNumber": "",
+    "sourceRow": 231,
+    "type": "single",
+    "stem": "SF6电流互感器投运前，应检查无漏气，气体压力指示与（ ）规定相符，三相气压应调整一致。",
+    "options": {
+      "A": "制造厂",
+      "B": "出厂",
+      "C": "铭牌",
+      "D": "国家"
+    },
+    "correctAnswer": "A",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:0c60cd905e13",
+    "originalNumber": "",
+    "sourceRow": 232,
+    "type": "single",
+    "stem": "电容器允许在（ ）±5%波动范围内长期运行。",
+    "options": {
+      "A": "电压",
+      "B": "电流",
+      "C": "额定电压",
+      "D": "额定电流"
+    },
+    "correctAnswer": "C",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:cbbe110f61d9",
+    "originalNumber": "",
+    "sourceRow": 233,
+    "type": "single",
+    "stem": "电流互感器二次侧严禁开路，备用的二次绕组应（ ）。",
+    "options": {
+      "A": "接地",
+      "B": "短接接地",
+      "C": "断开",
+      "D": "戴绝缘罩"
+    },
+    "correctAnswer": "B",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:75b4df47655e",
+    "originalNumber": "",
+    "sourceRow": 234,
+    "type": "single",
+    "stem": "110V蓄电池组的绝缘电阻不小于（ ）MΩ。",
+    "options": {
+      "A": "0.4",
+      "B": "0.3",
+      "C": "0.1",
+      "D": "0.2"
+    },
+    "correctAnswer": "C",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:f53dfb87df09",
+    "originalNumber": "",
+    "sourceRow": 235,
+    "type": "single",
+    "stem": "站用交流电源柜各级开关动、热稳定、（ ）和级差配合应配置合理。",
+    "options": {
+      "A": "开断容量",
+      "B": "出线回数",
+      "C": "保护接地",
+      "D": "二次回路"
+    },
+    "correctAnswer": "A",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:668841440286",
+    "originalNumber": "",
+    "sourceRow": 236,
+    "type": "single",
+    "stem": "自然循环风冷（ONAF）变压器，顶层油温不宜经常超过（ ）。",
+    "options": {
+      "A": "95℃",
+      "B": "80℃",
+      "C": "70℃",
+      "D": "85℃"
+    },
+    "correctAnswer": "D",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:15460d8374f5",
+    "originalNumber": "",
+    "sourceRow": 237,
+    "type": "single",
+    "stem": "检修后或长期停用的母线，投运前须用（ ）对母线充电。",
+    "options": {
+      "A": "带保护的断路器",
+      "B": "断路器",
+      "C": "隔离开关"
+    },
+    "correctAnswer": "A",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:f335e15f45fd",
+    "originalNumber": "",
+    "sourceRow": 238,
+    "type": "single",
+    "stem": "穿墙套管送电前，应（ ），各项检查项目合格，各项指标满足要求，方可投运",
+    "options": {
+      "A": "试验合格",
+      "B": "外观完好",
+      "C": "绝缘正常"
+    },
+    "correctAnswer": "A",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:ec79743c8578",
+    "originalNumber": "",
+    "sourceRow": 239,
+    "type": "single",
+    "stem": "在对断路器进行红外检测精测时，110kV断路器周期为（ ）",
+    "options": {
+      "A": "3个月",
+      "B": "6个月",
+      "C": "12个月",
+      "D": "1个月"
+    },
+    "correctAnswer": "B",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:cf8e88af275b",
+    "originalNumber": "",
+    "sourceRow": 240,
+    "type": "single",
+    "stem": "运维人员（ ）进行一次照明装置的检查维护",
+    "options": {
+      "A": "两月",
+      "B": "每季度",
+      "C": "每月",
+      "D": "半年"
+    },
+    "correctAnswer": "B",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:f29fb799f37d",
+    "originalNumber": "",
+    "sourceRow": 241,
+    "type": "single",
+    "stem": "运行中的电流互感器二次侧只允许有一个接地点，独立的、与其他电流互感器的二次回路没有电气联系的二次回路应在（ ）。",
+    "options": {
+      "A": "开关场一点接地",
+      "B": "保护屏内一点接地",
+      "C": "开关场、保护屏两点接地",
+      "D": "开关场两点接地"
+    },
+    "correctAnswer": "A",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:3ef22ad876a1",
+    "originalNumber": "",
+    "sourceRow": 242,
+    "type": "single",
+    "stem": "新安装的阀控密封蓄电池组，应进行全核对性放电试验。以后每隔（ ）年进行一次核对性放电试验",
+    "options": {
+      "A": "一",
+      "B": "两",
+      "C": "三",
+      "D": "四"
+    },
+    "correctAnswer": "B",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:fb5e3b5ddf61",
+    "originalNumber": "",
+    "sourceRow": 243,
+    "type": "single",
+    "stem": "隔离开关运维细则中要求，隔离开关导电回路长期工作温度不宜超过（ ）℃。",
+    "options": {
+      "A": "60",
+      "B": "70",
+      "C": "80",
+      "D": "85"
+    },
+    "correctAnswer": "C",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:311ddd345b1e",
+    "originalNumber": "",
+    "sourceRow": 244,
+    "type": "single",
+    "stem": "到货验收由项目（ ）组织，运检部选派相关专业技术人员参加。",
+    "options": {
+      "A": "运检部",
+      "B": "建设部",
+      "C": "管理单位",
+      "D": "物资部"
+    },
+    "correctAnswer": "C",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:e8eb2eab6e7e",
+    "originalNumber": "",
+    "sourceRow": 245,
+    "type": "single",
+    "stem": "在额定电压下对站用变的冲击合闸试验，冲击合闸宜在站用变（）进行，应无异常现象。",
+    "options": {
+      "A": "高压侧",
+      "B": "低压侧",
+      "C": "各侧",
+      "D": "中压侧"
+    },
+    "correctAnswer": "A",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:6fb65fc65031",
+    "originalNumber": "",
+    "sourceRow": 246,
+    "type": "single",
+    "stem": "当任一台站用变退出时，备用站用变应能（    ）至失电的工作母线段继续供电。",
+    "options": {
+      "A": "自动切换",
+      "B": "手动切换",
+      "C": "禁止切换",
+      "D": "手动转换"
+    },
+    "correctAnswer": "A",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:d1007ba4fbc5",
+    "originalNumber": "",
+    "sourceRow": 247,
+    "type": "single",
+    "stem": "倒闸操作由（）填用操作票。",
+    "options": {
+      "A": "负责人",
+      "B": "操作人员",
+      "C": "监护人",
+      "D": "班站长"
+    },
+    "correctAnswer": "B",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:7569ee10c9d1",
+    "originalNumber": "",
+    "sourceRow": 248,
+    "type": "single",
+    "stem": "采用间接验电判断时，至少应有（）的指示发生对应变化，且所有这些确定的指示均已同时发生对应变化，才能确认该设备已无电。",
+    "options": {
+      "A": "两个非同样原理或非同源",
+      "B": "三个非同样原理或非同源",
+      "C": "两个非同样原理和非同",
+      "D": "三个非同样原理和非同源"
+    },
+    "correctAnswer": "A",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:605fc087a465",
+    "originalNumber": "",
+    "sourceRow": 249,
+    "type": "single",
+    "stem": "停电拉闸操作应按照（）的顺序依次进行。",
+    "options": {
+      "A": "断路器（开关）—电源侧隔离开关（刀闸）—负荷侧隔离开关（刀闸）",
+      "B": "断路器（开关）—负荷侧隔离开关（刀闸）—电源侧隔离开关（刀闸）",
+      "C": "负荷侧隔离开关（刀闸）—电源侧隔离开关（刀闸）—断路器（开关）",
+      "D": "电源侧隔离开关（刀闸）—负荷侧隔离开关（刀闸）—断路器（开关）"
+    },
+    "correctAnswer": "B",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:8f10c7932bd6",
+    "originalNumber": "",
+    "sourceRow": 250,
+    "type": "single",
+    "stem": "隔离开关刀口设备缺陷判断为一般缺陷的为（）。",
+    "options": {
+      "A": "相对温差大于35%，但热点温度未达到严重缺陷温度值",
+      "B": "热点温度70℃，相对温差大于80%",
+      "C": "热点温度大于90℃，相对温差大于80%",
+      "D": "热点温度大于130℃，相对温差大于95%"
+    },
+    "correctAnswer": "A",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:3679a4cbc499",
+    "originalNumber": "",
+    "sourceRow": 251,
+    "type": "single",
+    "stem": "在某次红外测温过程中，发现某GIS间隔的出线套管A相接头的最高温度为56℃，测试时的环境温度为35℃，正常B相接头的最高温度为45℃，则A相接头的缺陷性质为（     ）。",
+    "options": {
+      "A": "一般缺陷",
+      "B": "严重缺陷",
+      "C": "紧急缺陷",
+      "D": "无缺陷"
+    },
+    "correctAnswer": "A",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:ed3b680d8bb8",
+    "originalNumber": "",
+    "sourceRow": 252,
+    "type": "single",
+    "stem": "应使用（）取气体继电器的气样。",
+    "options": {
+      "A": "干燥玻璃瓶",
+      "B": "医用注射器",
+      "C": "油桶",
+      "D": "玻璃注射器"
+    },
+    "correctAnswer": "D",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:94832d432f7d",
+    "originalNumber": "",
+    "sourceRow": 253,
+    "type": "single",
+    "stem": "“××线××重合闸动作”信息属于哪一类告警信息（）。",
+    "options": {
+      "A": "事故信息",
+      "B": "异常信息",
+      "C": "变位信息",
+      "D": "越限信息"
+    },
+    "correctAnswer": "A",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:19888d31e534",
+    "originalNumber": "",
+    "sourceRow": 254,
+    "type": "single",
+    "stem": "六氟化硫设备交接验收指标中规定无电弧分解物隔室的含水量为（   ）。",
+    "options": {
+      "A": "≤150",
+      "B": "≤300",
+      "C": "≤350",
+      "D": "≤450"
+    },
+    "correctAnswer": "B",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:03895a194d73",
+    "originalNumber": "",
+    "sourceRow": 255,
+    "type": "single",
+    "stem": "变电站一键顺控改造中母线和各间隔宜使用电压互感器数据，无电压互感器时应增加具备（   ）的三相带电显示装置。",
+    "options": {
+      "A": "遥信、自检功能",
+      "B": "遥信、闭锁功能",
+      "C": "遥测、自检功能",
+      "D": "遥测、闭锁功能"
+    },
+    "correctAnswer": "A",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:420e891b20d6",
+    "originalNumber": "",
+    "sourceRow": 256,
+    "type": "single",
+    "stem": "防误逻辑规则应满足变电站不同运行方式下倒闸操作的“（ ）”要求。",
+    "options": {
+      "A": "安全",
+      "B": "一键顺控",
+      "C": "五防",
+      "D": "风险管控"
+    },
+    "correctAnswer": "C",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:59d01f3b6ea6",
+    "originalNumber": "",
+    "sourceRow": 257,
+    "type": "single",
+    "stem": "（    ）及以上电压等级断路器必须具备双跳闸线圈机构。",
+    "options": {
+      "A": "110kV",
+      "B": "220kV",
+      "C": "330kV",
+      "D": "500kV"
+    },
+    "correctAnswer": "B",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:7e31dbcc1a5f",
+    "originalNumber": "",
+    "sourceRow": 258,
+    "type": "single",
+    "stem": "III类严重违章按（    ）安全事件惩处。",
+    "options": {
+      "A": "四级",
+      "B": "五级",
+      "C": "六级",
+      "D": "七级"
+    },
+    "correctAnswer": "D",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:3b89fcd998e0",
+    "originalNumber": "",
+    "sourceRow": 259,
+    "type": "single",
+    "stem": "直流电源系统蓄电池的评判中，220V蓄电池组的绝缘电阻（ ）。",
+    "options": {
+      "A": "不小于0.1MΩ",
+      "B": "不小于0.2MΩ",
+      "C": "不小于0.5MΩ",
+      "D": "不小于1MΩ"
+    },
+    "correctAnswer": "B",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:5bbe155ef1ad",
+    "originalNumber": "",
+    "sourceRow": 260,
+    "type": "single",
+    "stem": "变压器现场温度计指示、控制室温度显示装置、监控系统的温度基本保持一致，误差一般不超过（ ）。",
+    "options": {
+      "A": "3℃",
+      "B": "5℃",
+      "C": "7℃",
+      "D": "10℃"
+    },
+    "correctAnswer": "B",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:584cb426503f",
+    "originalNumber": "",
+    "sourceRow": 261,
+    "type": "single",
+    "stem": "开关柜红外检测周期：新安装及A、B类检修重新投运后（ ）周内。",
+    "options": {
+      "A": "1",
+      "B": "2",
+      "C": "3",
+      "D": "4"
+    },
+    "correctAnswer": "A",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:1fad67c3df36",
+    "originalNumber": "",
+    "sourceRow": 262,
+    "type": "single",
+    "stem": "铁心对地绝缘电阻测试应采用（）V兆欧表测量，持续时间为1min，应无闪络及击穿现象。",
+    "options": {
+      "A": "500",
+      "B": "1000",
+      "C": "1500",
+      "D": "2000"
+    },
+    "correctAnswer": "B",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:04c96059c86e",
+    "originalNumber": "",
+    "sourceRow": 263,
+    "type": "single",
+    "stem": "防小动物挡板应编号，标志清楚，外观完好、无破损，防鼠板高度不低于( )cm",
+    "options": {
+      "A": "30",
+      "B": "40",
+      "C": "50",
+      "D": "60"
+    },
+    "correctAnswer": "B",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:8545b0d0ef43",
+    "originalNumber": "",
+    "sourceRow": 264,
+    "type": "single",
+    "stem": "一键顺控一次设备改造中隔离开关应具备遥控操作功能，其位置信号的采集应采用（   ）。",
+    "options": {
+      "A": "单位置接点遥信",
+      "B": "单点遥信",
+      "C": "双位置接点遥信",
+      "D": "双点遥信"
+    },
+    "correctAnswer": "C",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:f8d31e8e3a9f",
+    "originalNumber": "",
+    "sourceRow": 265,
+    "type": "single",
+    "stem": "泡沫灭火器适用于扑灭的火灾类型是（）。",
+    "options": {
+      "A": "一般固体和可燃液体火灾",
+      "B": "气体火灾",
+      "C": "电气火灾",
+      "D": "金属火灾"
+    },
+    "correctAnswer": "A",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:75a41af34869",
+    "originalNumber": "",
+    "sourceRow": 266,
+    "type": "single",
+    "stem": "强制性防止电气误操作措施是指在设备的电动操作控制回路中（   ）受闭锁回路控制的接点，在设备的手动操控部件上加装受闭锁回路控制的锁具，防误锁具的操作不得有走空程现象。",
+    "options": {
+      "A": "并联",
+      "B": "串联",
+      "C": "并联或串联",
+      "D": "并联和串联"
+    },
+    "correctAnswer": "B",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:11a64bed1524",
+    "originalNumber": "",
+    "sourceRow": 267,
+    "type": "single",
+    "stem": "新投运和解体检修后的开关柜的暂态地电压局部放电检测，应在投运后（ ）个月内进行一次运行电压下的检测，记录开关柜每一面的测试数据作为初始数据，以后测试中作为参考。",
+    "options": {
+      "A": "1",
+      "B": "2",
+      "C": "3月",
+      "D": "6"
+    },
+    "correctAnswer": "A",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:f8a84236461b",
+    "originalNumber": "",
+    "sourceRow": 268,
+    "type": "multiple",
+    "stem": "断路器（    ）中，应进行行程曲线测试，并同时测量分/合闸线圈电流波形。",
+    "options": {
+      "A": "出厂试验",
+      "B": "交接试验",
+      "C": "例行试验",
+      "D": "特性试验"
+    },
+    "correctAnswer": "BC",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:360679e54192",
+    "originalNumber": "",
+    "sourceRow": 269,
+    "type": "multiple",
+    "stem": "易燃易爆物品应存放在特种材料库房，设置“严禁烟火”标志，并有专人负责管理：单位应对从业人员进行(  )。",
+    "options": {
+      "A": "安全教育",
+      "B": "法制教育",
+      "C": "岗位技术培训",
+      "D": "集中考试"
+    },
+    "correctAnswer": "ABC",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:6d42ab3f0c2b",
+    "originalNumber": "",
+    "sourceRow": 270,
+    "type": "multiple",
+    "stem": "出现运行规程中没有的特殊运行方式调整或非典型操作任务操作时，使用的操作票应经（    ）审核。",
+    "options": {
+      "A": "运行专责人员",
+      "B": "班长",
+      "C": "专职工程师",
+      "D": "值班负责人"
+    },
+    "correctAnswer": "ABC",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:992b54474158",
+    "originalNumber": "",
+    "sourceRow": 271,
+    "type": "multiple",
+    "stem": "变电倒闸操作勘察人员应认真核对倒闸操作范围内（  ）等信息。",
+    "options": {
+      "A": "设备设施运行状态",
+      "B": "隐患",
+      "C": "缺陷",
+      "D": "保护及安全自动装置（压板）投退范围"
+    },
+    "correctAnswer": "ABCD",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:4f6517e45d09",
+    "originalNumber": "",
+    "sourceRow": 272,
+    "type": "multiple",
+    "stem": "变压器下列哪些保护装置应投信号（ ）。",
+    "options": {
+      "A": "本体轻瓦斯",
+      "B": "真空型有载调压开关轻瓦斯（油中熄弧型有载调压开关不宜投入轻瓦斯）",
+      "C": "有载重瓦斯",
+      "D": "压力释放阀"
+    },
+    "correctAnswer": "ABD",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:6b74a207b0db",
+    "originalNumber": "",
+    "sourceRow": 273,
+    "type": "multiple",
+    "stem": "允许隔离开关操作的范围（ ）",
+    "options": {
+      "A": "拉、合消弧线圈",
+      "B": "拉、合电压互感器、避雷器或220kV及以下电压等级空载母线",
+      "C": "拉、合与运行断路器并联的旁路电流",
+      "D": "拉、合电压在10kV及以下时，电流小于70的环路均衡电流"
+    },
+    "correctAnswer": "CD",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:6fdc734444f2",
+    "originalNumber": "",
+    "sourceRow": 274,
+    "type": "multiple",
+    "stem": "直流母线电压异常处理，下列做法正确的是（ ）",
+    "options": {
+      "A": "检查充电装置输出电压和蓄电池充电方式，综合判断直流母线电压是否异常",
+      "B": "因蓄电池未自动切换至浮充电运行方式导致直流母线电压异常，应手动调整到浮充电运行方式",
+      "C": "因充电装置故障导致直流母线电压异常，应停用该充电装置，并更换新装置，或调整直流系统运行方式，由另一段直流系统带全站负荷",
+      "D": "检查直流母线电压正常后，联系检修人员处理"
+    },
+    "correctAnswer": "ABD",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:21a1255cad3a",
+    "originalNumber": "",
+    "sourceRow": 275,
+    "type": "multiple",
+    "stem": "如端子箱内有凝露，正确的处理措施有（ ）。",
+    "options": {
+      "A": "检查驱潮加热装置运行是否正常，如果驱潮加热装置故障，应及时更换",
+      "B": "如果防凝露装置正常，应查找受潮原因，如箱体密封损坏，应及时处理箱体密封",
+      "C": "如果是天气原因造成箱体凝露，可开启箱门通风干燥并做好防小动物措施，必要时使用干燥的抹布均匀地擦除，擦拭的过程应快速，并做好防范措施",
+      "D": "如箱体凝露危及设备安全运行时，向值班调控人员申请停运处理"
+    },
+    "correctAnswer": "ABD",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:a10b082f5b6a",
+    "originalNumber": "",
+    "sourceRow": 276,
+    "type": "multiple",
+    "stem": "（ ）等防火、防爆重点场所应采用防爆型的照明、通风设备。",
+    "options": {
+      "A": "酸性蓄电池室",
+      "B": "油处理室",
+      "C": "大物流仓储",
+      "D": "油罐室"
+    },
+    "correctAnswer": "ABCD",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:152c15bd310f",
+    "originalNumber": "",
+    "sourceRow": 277,
+    "type": "multiple",
+    "stem": "对现场的安全设施，应加强管理，及时（    ）,确保其安全性能和功能满足相关标准、规定和规程要求。",
+    "options": {
+      "A": "完善",
+      "B": "定期维护",
+      "C": "保养",
+      "D": "更换"
+    },
+    "correctAnswer": "ABC",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:38532bf6c770",
+    "originalNumber": "",
+    "sourceRow": 278,
+    "type": "multiple",
+    "stem": "对于油浸站用(接地)变本体呼吸器中，（  ）应报一般缺陷。",
+    "options": {
+      "A": "负荷或环境温度明显变化下，呼吸器较长时间不呼吸",
+      "B": "硅胶桶玻璃破损，引起硅胶变色加速",
+      "C": "硅胶罐干燥器损坏",
+      "D": "硅胶潮解变色部分超过总量的2/3"
+    },
+    "correctAnswer": "BCD",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:075ed8519373",
+    "originalNumber": "",
+    "sourceRow": 279,
+    "type": "multiple",
+    "stem": "金属氧化物避雷器（  ），试验数据严重超标，无法继续运行的定为危急缺陷。",
+    "options": {
+      "A": "工频放电电压不合格",
+      "B": "电导电流及串联组合元件的非线性因数差值不合格",
+      "C": "绝缘电阻不合格",
+      "D": "交流泄漏电流超标"
+    },
+    "correctAnswer": "ABCD",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:1b6690482d96",
+    "originalNumber": "",
+    "sourceRow": 280,
+    "type": "multiple",
+    "stem": "火灾报警应报告哪些内容（ ）",
+    "options": {
+      "A": "地点，火势",
+      "B": "燃烧物和大约数量、范围",
+      "C": "报警人姓名及电话号码",
+      "D": "公安消防部门需要了解的其他情况。"
+    },
+    "correctAnswer": "ABCD",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:abcfd35dea2f",
+    "originalNumber": "",
+    "sourceRow": 281,
+    "type": "multiple",
+    "stem": "二次设备防误应做到（   ）。",
+    "options": {
+      "A": "防止误碰、误动运行的二次设备",
+      "B": "防止误（漏）投或停继电保护及安全自动装置",
+      "C": "防止误整定、误设置继电保护及安全自动装置的定值",
+      "D": "防止继电保护及安全自动装置操作顺序错误。"
+    },
+    "correctAnswer": "ABCD",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:084a9ab8dda0",
+    "originalNumber": "",
+    "sourceRow": 282,
+    "type": "multiple",
+    "stem": "电气设备操作控制功能可按（   ）的分层操作原则考虑。无论设备处在哪一层操作控制，都应具备防误闭锁功能。",
+    "options": {
+      "A": "远方操作",
+      "B": "站控层",
+      "C": "间隔层",
+      "D": "设备层"
+    },
+    "correctAnswer": "ABCD",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:1538af12b243",
+    "originalNumber": "",
+    "sourceRow": 283,
+    "type": "multiple",
+    "stem": "基建设备与运行设备接引后，其（）应加锁。",
+    "options": {
+      "A": "隔离开关（刀闸）操作手柄",
+      "B": "端子箱",
+      "C": "网门",
+      "D": "机构箱"
+    },
+    "correctAnswer": "AC",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:e1bd12bcc128",
+    "originalNumber": "",
+    "sourceRow": 284,
+    "type": "multiple",
+    "stem": "大型倒闸操作，（    ）人员应提前到位配合。",
+    "options": {
+      "A": "一次检修人员",
+      "B": "二次检修人员",
+      "C": "管理人员",
+      "D": "机具班人员"
+    },
+    "correctAnswer": "AB",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:9bd1a30dbe18",
+    "originalNumber": "",
+    "sourceRow": 285,
+    "type": "multiple",
+    "stem": "()倒闸操作可不编制预控措施卡。",
+    "options": {
+      "A": "事故紧急处理",
+      "B": "拉合断路器的单一操作",
+      "C": "投退单一保护压板",
+      "D": "投退保护通道"
+    },
+    "correctAnswer": "ABCD",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:13d74c6ec904",
+    "originalNumber": "",
+    "sourceRow": 286,
+    "type": "multiple",
+    "stem": "停运中的电压互感器投入运行后，应立即检查以下哪些内容。（ ）",
+    "options": {
+      "A": "电压指示情况",
+      "B": "电流指示情况",
+      "C": "本体有无异常现象",
+      "D": "接头是否发热"
+    },
+    "correctAnswer": "AC",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:74ab06d39e47",
+    "originalNumber": "",
+    "sourceRow": 287,
+    "type": "multiple",
+    "stem": "高压熔断器过热的现象有（ ）。",
+    "options": {
+      "A": "打火",
+      "B": "熔断器变色",
+      "C": "温升异常",
+      "D": "外观出现裂纹"
+    },
+    "correctAnswer": "BC",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:79d635a39010",
+    "originalNumber": "",
+    "sourceRow": 288,
+    "type": "multiple",
+    "stem": "SF6电流互感器密度继电器应（ ）能将表计、控制电缆接线端子遮盖。",
+    "options": {
+      "A": "便于运维人员观察",
+      "B": "调整",
+      "C": "维护",
+      "D": "防雨罩应安装牢固"
+    },
+    "correctAnswer": "AD",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:69a03df7e240",
+    "originalNumber": "",
+    "sourceRow": 289,
+    "type": "multiple",
+    "stem": "下列（ ）属于开关柜手车断路器不能分、合闸的处理方法。",
+    "options": {
+      "A": "检查手车断路器储能是否正常",
+      "B": "检查手车断路器控制方式把手位置是否正确",
+      "C": "检查手车二次插头是否插好、有无接触不良",
+      "D": "检查操作步骤是否正确，电气闭锁是否正常。"
+    },
+    "correctAnswer": "ABCD",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:c3d9290ce5a1",
+    "originalNumber": "",
+    "sourceRow": 290,
+    "type": "multiple",
+    "stem": "鸟类活动频繁的变电站，应在设备构支架合适的位置上安装必要的（ ）",
+    "options": {
+      "A": "防鸟装置",
+      "B": "驱鸟装置",
+      "C": "鸟窝",
+      "D": "标识牌"
+    },
+    "correctAnswer": "AB",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:b8ce33c21d23",
+    "originalNumber": "",
+    "sourceRow": 291,
+    "type": "multiple",
+    "stem": "每半年对箱体内的（ ）进行一次检查维护",
+    "options": {
+      "A": "熔断器",
+      "B": "空气开关",
+      "C": "接触器",
+      "D": "插座"
+    },
+    "correctAnswer": "ABCD",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:03ac17657bbf",
+    "originalNumber": "",
+    "sourceRow": 292,
+    "type": "multiple",
+    "stem": "断路器红外检测范围包括断路器引线、线夹、灭弧室、外绝缘及二次回路检测重点为断路器（ ）",
+    "options": {
+      "A": "引线",
+      "B": "线夹",
+      "C": "灭弧室",
+      "D": "二次回路"
+    },
+    "correctAnswer": "ABCD",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:f47439361991",
+    "originalNumber": "",
+    "sourceRow": 293,
+    "type": "multiple",
+    "stem": "断路器全面巡视是在例行巡视基础上增加（ ）项目",
+    "options": {
+      "A": "抄录断路器油位",
+      "B": "SF6气体压力、液压（气动）操动机构压力",
+      "C": "断路器动作次数",
+      "D": "操动机构电机动作次数"
+    },
+    "correctAnswer": "ABCD",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:7b72bc69a3de",
+    "originalNumber": "",
+    "sourceRow": 294,
+    "type": "multiple",
+    "stem": "断路器油位过高如测温结果正常，则可能由于（ ）、（ ）或（ ）假油位造成，应联系检修人员处理，并加强监视",
+    "options": {
+      "A": "气温过高",
+      "B": "检修后补油过多",
+      "C": "假油位",
+      "D": "油位观察窗模糊"
+    },
+    "correctAnswer": "ABC",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:59576dcf990d",
+    "originalNumber": "",
+    "sourceRow": 295,
+    "type": "multiple",
+    "stem": "电压互感器停用操作，应注意哪些事项：",
+    "options": {
+      "A": "二次回路空开或熔断器在拉开相应一次隔离开关后再操作",
+      "B": "按继电保护和自动装置有关规定要求变更运行方式，防止继电保护误动和拒动",
+      "C": "将二次回路主熔断器或二次空气开关断开，防止电压反送"
+    },
+    "correctAnswer": "BC",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:0cc07aece2ec",
+    "originalNumber": "",
+    "sourceRow": 296,
+    "type": "multiple",
+    "stem": "以下电压互感器红外检测周期正确的是：（ ）",
+    "options": {
+      "A": "35kV及以下：1年",
+      "B": "新投运后1周内（但应超过48小时）",
+      "C": "220kV：3个月",
+      "D": "110（66）kV：一年"
+    },
+    "correctAnswer": "AC",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:932a9f1ada67",
+    "originalNumber": "",
+    "sourceRow": 297,
+    "type": "multiple",
+    "stem": "关于站用变运行温度，说法正确的是（ ）。",
+    "options": {
+      "A": "油浸式站用变的上层油温不超过85℃",
+      "B": "油浸式站用变温升不超过50K",
+      "C": "正常运行时，油浸式站用变上层油温不宜经常超过85℃",
+      "D": "正常运行时，干式站用变的绝缘系统温度为105℃，额定电流下的绕组平均温升限值为60K"
+    },
+    "correctAnswer": "CD",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:cba8c8b22005",
+    "originalNumber": "",
+    "sourceRow": 298,
+    "type": "multiple",
+    "stem": "电缆竖井中应分层设置（ ），电缆沟每隔一定的距离（ ）应采取防火隔离措施。",
+    "options": {
+      "A": "防火隔板",
+      "B": "防火墙",
+      "C": "40米",
+      "D": "60米",
+      "E": "80米"
+    },
+    "correctAnswer": "AD",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:61e7ef9e7bdd",
+    "originalNumber": "",
+    "sourceRow": 299,
+    "type": "multiple",
+    "stem": "开关弹簧未储能常见原因有哪些？（  ）",
+    "options": {
+      "A": "开关正常合闸后发出该信息",
+      "B": "储能行程开关损坏",
+      "C": "储能电机故障",
+      "D": "电机控制回路故障"
+    },
+    "correctAnswer": "ABCD",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:ff3f479099db",
+    "originalNumber": "",
+    "sourceRow": 300,
+    "type": "multiple",
+    "stem": "（ ）GIS室吊装平台大门宜采用电动卷帘门，并充分考虑抗风能力，高度、宽度满足抢修要求。",
+    "options": {
+      "A": "110kV",
+      "B": "220kV",
+      "C": "300kV",
+      "D": "35kV"
+    },
+    "correctAnswer": "ABC",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:7c81b14e7f7a",
+    "originalNumber": "",
+    "sourceRow": 301,
+    "type": "multiple",
+    "stem": "户外高压熔断器更换过程中（ ）。",
+    "options": {
+      "A": "登高作业应使用合格的绝缘梯",
+      "B": "应有专人扶梯",
+      "C": "登高者使用合格的安全带",
+      "D": "应使用扳手或螺丝刀拆卸无弹簧侧熔断器套管侧盖"
+    },
+    "correctAnswer": "ABCD",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:c98fe74a411a",
+    "originalNumber": "",
+    "sourceRow": 302,
+    "type": "multiple",
+    "stem": "（ ）期间应增加开关柜红外精确检测？",
+    "options": {
+      "A": "迎峰度夏（冬）",
+      "B": "大负荷",
+      "C": "检修结束送电",
+      "D": "保电期间"
+    },
+    "correctAnswer": "ABCD",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:f454ccf14cce",
+    "originalNumber": "",
+    "sourceRow": 303,
+    "type": "multiple",
+    "stem": "变电站所用电停电或全站交流电源失电，直流电源蓄电池带全站直流电源负载期间特殊巡视检查，内容为（ ）。",
+    "options": {
+      "A": "蓄电池带负载时间严格控制在规程要求的时间范围内",
+      "B": "直流控制母线、动力母线电压、蓄电池组电压值在规定范围内",
+      "C": "各支路直流断路器位置正确",
+      "D": "各支路的运行监视信号完好、指示正常"
+    },
+    "correctAnswer": "ABCD",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:e942a445c1e1",
+    "originalNumber": "",
+    "sourceRow": 304,
+    "type": "multiple",
+    "stem": "组合电器声响异常伴有振动声时，检查组合电器（ ）紧固螺栓有无松动，必要时联系检修人员处理。",
+    "options": {
+      "A": "套管",
+      "B": "外壳",
+      "C": "接地",
+      "D": "带电显示装置"
+    },
+    "correctAnswer": "BC",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:2b05fc014972",
+    "originalNumber": "",
+    "sourceRow": 305,
+    "type": "multiple",
+    "stem": "变压器熄灯巡视项目有（ ）。",
+    "options": {
+      "A": "引线、接头、套管末屏无放电",
+      "B": "引线、接头、套管末屏无发红迹象",
+      "C": "套管无闪络、放电",
+      "D": "变压器声响均匀、正常"
+    },
+    "correctAnswer": "ABC",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:c5ebe00c1c9a",
+    "originalNumber": "",
+    "sourceRow": 306,
+    "type": "multiple",
+    "stem": "主设备及设备构架接地引下线均应符合（ ）的要求",
+    "options": {
+      "A": "热稳定校核",
+      "B": "机械强度",
+      "C": "动稳定校核",
+      "D": "绝缘强度"
+    },
+    "correctAnswer": "AB",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:d7579acaa5e6",
+    "originalNumber": "",
+    "sourceRow": 307,
+    "type": "judgment",
+    "stem": "如母联断路器设有断口均压电容且母线电压互感器为电磁式的，为了避免拉开母联断路器后可能产生串联谐振而引起过电压，应先拉开母联断路器，再停用母线电压互感器；复役时相反。",
+    "options": {
+      "A": "正确",
+      "B": "错误"
+    },
+    "correctAnswer": "B",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:9275ec538268",
+    "originalNumber": "",
+    "sourceRow": 308,
+    "type": "judgment",
+    "stem": "电流互感器本体热点温度超过55℃，应加强监视，按缺陷处理流程上报。",
+    "options": {
+      "A": "正确",
+      "B": "错误"
+    },
+    "correctAnswer": "A",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:1a6882063bba",
+    "originalNumber": "",
+    "sourceRow": 309,
+    "type": "judgment",
+    "stem": "当断路器开断额定电流的次数比其允许额定电流开断次数少一次时，应向值班调控人员申请退出该断路器的重合闸。",
+    "options": {
+      "A": "正确",
+      "B": "错误"
+    },
+    "correctAnswer": "B",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:e40fe4d925bf",
+    "originalNumber": "",
+    "sourceRow": 310,
+    "type": "judgment",
+    "stem": "不得将两台变压器的中性点同时接到一台消弧线圈上。",
+    "options": {
+      "A": "正确",
+      "B": "错误"
+    },
+    "correctAnswer": "A",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:081050f9bbae",
+    "originalNumber": "",
+    "sourceRow": 311,
+    "type": "judgment",
+    "stem": "变电运维管理规定中，智能巡检机器人巡视结果异常时，应进行复测，如复测结果仍有问题，立即安排人员进行现场核实。",
+    "options": {
+      "A": "正确",
+      "B": "错误"
+    },
+    "correctAnswer": "B",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:8fbad8638899",
+    "originalNumber": "",
+    "sourceRow": 312,
+    "type": "judgment",
+    "stem": "SF6电压互感器压力表偏出正常压力区时，应及时上报并查明原因，压力降低应进行补气处理。",
+    "options": {
+      "A": "正确",
+      "B": "错误"
+    },
+    "correctAnswer": "A",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:c877bcf84971",
+    "originalNumber": "",
+    "sourceRow": 313,
+    "type": "judgment",
+    "stem": "直流回路可采用交流空气断路器。",
+    "options": {
+      "A": "正确",
+      "B": "错误"
+    },
+    "correctAnswer": "B",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:f3b03390e0c3",
+    "originalNumber": "",
+    "sourceRow": 314,
+    "type": "judgment",
+    "stem": "油浸式站用变的上层油温不超过95℃，温升不超过50K。",
+    "options": {
+      "A": "正确",
+      "B": "错误"
+    },
+    "correctAnswer": "B",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:5577b3f274ea",
+    "originalNumber": "",
+    "sourceRow": 315,
+    "type": "judgment",
+    "stem": "无人值班变电站，强油循环风冷变压器的冷却装置全停，宜投信号。",
+    "options": {
+      "A": "正确",
+      "B": "错误"
+    },
+    "correctAnswer": "B",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:70aed958d501",
+    "originalNumber": "",
+    "sourceRow": 316,
+    "type": "judgment",
+    "stem": "顺控操作因故中止后，可转就地手动操作。手动操作时由原五防主机或监控主机实现防误闭锁功能。",
+    "options": {
+      "A": "正确",
+      "B": "错误"
+    },
+    "correctAnswer": "B",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:221bb0111f50",
+    "originalNumber": "",
+    "sourceRow": 317,
+    "type": "judgment",
+    "stem": "变压器非电量保护装置采用就地安装方式时，应采用电缆跳闸。",
+    "options": {
+      "A": "正确",
+      "B": "错误"
+    },
+    "correctAnswer": "A",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:a5967c6f4a98",
+    "originalNumber": "",
+    "sourceRow": 318,
+    "type": "judgment",
+    "stem": "停用防误闭锁装置应经设备运维管理单位批准。",
+    "options": {
+      "A": "正确",
+      "B": "错误"
+    },
+    "correctAnswer": "A",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:a649fca3e689",
+    "originalNumber": "",
+    "sourceRow": 319,
+    "type": "judgment",
+    "stem": "一级动火工作票一般应提前10h小时办理。",
+    "options": {
+      "A": "正确",
+      "B": "错误"
+    },
+    "correctAnswer": "B",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:6ad8f7c6e357",
+    "originalNumber": "",
+    "sourceRow": 320,
+    "type": "judgment",
+    "stem": "油浸变压器有载开关储油柜有轻微渗油，未形成油滴属于一般缺陷。",
+    "options": {
+      "A": "正确",
+      "B": "错误"
+    },
+    "correctAnswer": "A",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:8e82ac1bc027",
+    "originalNumber": "",
+    "sourceRow": 321,
+    "type": "judgment",
+    "stem": "不承担跳合闸控制任务的二次设备均可不与一次设备同期投入。",
+    "options": {
+      "A": "正确",
+      "B": "错误"
+    },
+    "correctAnswer": "B",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:d2d6c696e654",
+    "originalNumber": "",
+    "sourceRow": 322,
+    "type": "judgment",
+    "stem": "开关场的就地端子箱内应设置截面不小于100mm2的裸铜排，并使用截面不小于80mm2的铜排（缆）与电缆沟道内的等电位接地网连接。",
+    "options": {
+      "A": "正确",
+      "B": "错误"
+    },
+    "correctAnswer": "B",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:fe03cc58b9da",
+    "originalNumber": "",
+    "sourceRow": 323,
+    "type": "judgment",
+    "stem": "开关柜一般运行规定要求进入开关室对开关柜进行巡视期间禁止远方操作开关,巡视完毕离开开关室后告知调控中心将电压自动控制（AVC）恢复至自动投切状态。",
+    "options": {
+      "A": "正确",
+      "B": "错误"
+    },
+    "correctAnswer": "A",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:3ba6d57245e6",
+    "originalNumber": "",
+    "sourceRow": 324,
+    "type": "judgment",
+    "stem": "可以使用隔离开关或高压熔断器拉开油位异常升高的电压互感器。",
+    "options": {
+      "A": "正确",
+      "B": "错误"
+    },
+    "correctAnswer": "B",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:f236a390f6ba",
+    "originalNumber": "",
+    "sourceRow": 325,
+    "type": "judgment",
+    "stem": "空心电抗器内部有鸟窝或异物,在保证安全距离的情况下，可采用不停电方法用绝缘棒将异物挑离。",
+    "options": {
+      "A": "正确",
+      "B": "错误"
+    },
+    "correctAnswer": "A",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:66acae60067f",
+    "originalNumber": "",
+    "sourceRow": 326,
+    "type": "judgment",
+    "stem": "Q/GDW 10231-2016无人值守变电站技术导则规定，变电站内信息采集应以电气间隔为单元进行连续采集。断路器、隔离开关和接地开关的位置采集应采取双接点方式。",
+    "options": {
+      "A": "正确",
+      "B": "错误"
+    },
+    "correctAnswer": "B",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:423680de561d",
+    "originalNumber": "",
+    "sourceRow": 327,
+    "type": "judgment",
+    "stem": "在条件许可时，无人值守变电站的变压器应按照ONAN、ONAF、OFAF、ODAF次序选择变压器冷却方式。",
+    "options": {
+      "A": "正确",
+      "B": "错误"
+    },
+    "correctAnswer": "A",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:2897c6d2f9d3",
+    "originalNumber": "",
+    "sourceRow": 328,
+    "type": "judgment",
+    "stem": "无人值守变电站的操作控制可按远方操作、站控层、间隔层、设备级的分层操作原则考虑，各层均应具备防误闭锁功能。",
+    "options": {
+      "A": "正确",
+      "B": "错误"
+    },
+    "correctAnswer": "A",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:a7a089335ce5",
+    "originalNumber": "",
+    "sourceRow": 329,
+    "type": "judgment",
+    "stem": "无人值守变电站保护功能压板应采用软压板方式，具备远方操作功能。",
+    "options": {
+      "A": "正确",
+      "B": "错误"
+    },
+    "correctAnswer": "B",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:b883234c80e8",
+    "originalNumber": "",
+    "sourceRow": 330,
+    "type": "judgment",
+    "stem": "无人值守变电站的断路器、隔离开关、接地开关的主回路应接触良好，操动机构、储能机构、辅助接点应可靠。",
+    "options": {
+      "A": "正确",
+      "B": "错误"
+    },
+    "correctAnswer": "A",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:a2f0e0302b7b",
+    "originalNumber": "",
+    "sourceRow": 331,
+    "type": "judgment",
+    "stem": "智能变电站中的电子式互感器的二次转换器（A/D 采样回路）、合并单元（MU）、光纤连接、智能终端、出口继电器、过程层网络交换机等设备内任一个元件损坏不应引起保护动作跳闸。",
+    "options": {
+      "A": "正确",
+      "B": "错误"
+    },
+    "correctAnswer": "B",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:8955d438dde0",
+    "originalNumber": "",
+    "sourceRow": 332,
+    "type": "judgment",
+    "stem": "断路器失灵启动、解复压闭锁、启动变压器保护联跳各侧及变压器保护跳母联 (分段)信号采用GOOSE网络传输方式。",
+    "options": {
+      "A": "正确",
+      "B": "错误"
+    },
+    "correctAnswer": "A",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:b7b2ffc1c45d",
+    "originalNumber": "",
+    "sourceRow": 333,
+    "type": "judgment",
+    "stem": "控制柜应具备温度、湿度的采集、调节功能，柜内温度控制在-10~50℃,湿度保持在 80%以下，并可通过智能终端 GOOSE接口上送温度、湿度信息。",
+    "options": {
+      "A": "正确",
+      "B": "错误"
+    },
+    "correctAnswer": "B",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:94eeee21402c",
+    "originalNumber": "",
+    "sourceRow": 334,
+    "type": "judgment",
+    "stem": "每台变压器、高压并联电抗器配置一套本体智能终端，本体智能终端包含完整的变压器、高压并联电抗器本体信息交互功能 (非电量动作报文、调档及及测温等)，并可提供用于闭锁调压、 启动风冷、启动充氮灭火等出口接点。",
+    "options": {
+      "A": "正确",
+      "B": "错误"
+    },
+    "correctAnswer": "A",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:54d1bf253dec",
+    "originalNumber": "",
+    "sourceRow": 335,
+    "type": "judgment",
+    "stem": "发生六级以上人身、电网、设备和信息系统事件，应立即按资产关系或管理关系逐级上报至公司总部",
+    "options": {
+      "A": "正确",
+      "B": "错误"
+    },
+    "correctAnswer": "A",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:ba9c0a886db1",
+    "originalNumber": "",
+    "sourceRow": 336,
+    "type": "judgment",
+    "stem": "防误装置的防误规则不得通过拓扑生成。",
+    "options": {
+      "A": "正确",
+      "B": "错误"
+    },
+    "correctAnswer": "B",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:5c8e4903c26a",
+    "originalNumber": "",
+    "sourceRow": 337,
+    "type": "judgment",
+    "stem": "顺控操作因故停止，转常规倒闸操作时，仍应有完善的防误闭锁功能。",
+    "options": {
+      "A": "正确",
+      "B": "错误"
+    },
+    "correctAnswer": "A",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:3217bbb8dc7b",
+    "originalNumber": "",
+    "sourceRow": 338,
+    "type": "judgment",
+    "stem": "一次、二次检修人员应结合设备检修调试联锁回路，及时消除防误装置和联锁回路缺陷，减少倒闸操作过程中突发异常情况。",
+    "options": {
+      "A": "正确",
+      "B": "错误"
+    },
+    "correctAnswer": "A",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:291c674003e6",
+    "originalNumber": "",
+    "sourceRow": 339,
+    "type": "judgment",
+    "stem": "操作人员具备正常操作和设备强制对位权限，不应具备“修改防误闭锁逻辑” 权限。",
+    "options": {
+      "A": "正确",
+      "B": "错误"
+    },
+    "correctAnswer": "B",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:73c4bcf60f38",
+    "originalNumber": "",
+    "sourceRow": 340,
+    "type": "judgment",
+    "stem": "当操作发生疑问时，应立即停止操作并向发令人报告，并禁止单人滞留在操作现场。",
+    "options": {
+      "A": "正确",
+      "B": "错误"
+    },
+    "correctAnswer": "A",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:52504cce7ed5",
+    "originalNumber": "",
+    "sourceRow": 341,
+    "type": "judgment",
+    "stem": "每两年至少对变电站消防给水及消火栓系统的消防水池进行全面清洗一次。",
+    "options": {
+      "A": "正确",
+      "B": "错误"
+    },
+    "correctAnswer": "A",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:9d9022d7e3a0",
+    "originalNumber": "",
+    "sourceRow": 342,
+    "type": "judgment",
+    "stem": "在已完成电缆防火措施的电缆孔洞等处新敷设或拆除电缆，必须修复防火封堵措施。",
+    "options": {
+      "A": "正确",
+      "B": "错误"
+    },
+    "correctAnswer": "B",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:89bb95c68879",
+    "originalNumber": "",
+    "sourceRow": 343,
+    "type": "judgment",
+    "stem": "消防联动控制、通信和报警线路采用暗敷设时若采用经阻燃处理的电缆必须穿金属管保护。",
+    "options": {
+      "A": "正确",
+      "B": "错误"
+    },
+    "correctAnswer": "B",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:50c620f96ca3",
+    "originalNumber": "",
+    "sourceRow": 344,
+    "type": "judgment",
+    "stem": "一级动火工作票的有效期为48h，二级动火工作票的有效期为120h。",
+    "options": {
+      "A": "正确",
+      "B": "错误"
+    },
+    "correctAnswer": "B",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:ab46182209cb",
+    "originalNumber": "",
+    "sourceRow": 345,
+    "type": "judgment",
+    "stem": "城市中心站及地下站排水系统应改造为自动排水系统，并接入城市排水系统。",
+    "options": {
+      "A": "正确",
+      "B": "错误"
+    },
+    "correctAnswer": "A",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:c0ff4999a5e7",
+    "originalNumber": "",
+    "sourceRow": 346,
+    "type": "judgment",
+    "stem": "组合电器汇控柜柜体接地排连接脱开属于严重缺陷。",
+    "options": {
+      "A": "正确",
+      "B": "错误"
+    },
+    "correctAnswer": "B",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:9e4962331138",
+    "originalNumber": "",
+    "sourceRow": 347,
+    "type": "judgment",
+    "stem": "开关柜内电流互感器本体发热，相间温差12K，属于一般缺陷",
+    "options": {
+      "A": "正确",
+      "B": "错误"
+    },
+    "correctAnswer": "A",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:e504194e132f",
+    "originalNumber": "",
+    "sourceRow": 348,
+    "type": "judgment",
+    "stem": "电容器组接线宜采用先串后并的接线方式。",
+    "options": {
+      "A": "正确",
+      "B": "错误"
+    },
+    "correctAnswer": "A",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:05ac68ec1f3a",
+    "originalNumber": "",
+    "sourceRow": 349,
+    "type": "judgment",
+    "stem": "变压器受到近区短路冲击跳闸后，应开展油中溶解气体组分分析、直流电阻、绕组变形及其他诊断性试验，综合判断无异常后方可投入运行。",
+    "options": {
+      "A": "正确",
+      "B": "错误"
+    },
+    "correctAnswer": "A",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:6e5f178512f4",
+    "originalNumber": "",
+    "sourceRow": 350,
+    "type": "judgment",
+    "stem": "SF6开关设备进行抽真空处理时可以使用麦氏真空计。",
+    "options": {
+      "A": "正确",
+      "B": "错误"
+    },
+    "correctAnswer": "B",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:e8db6a875a67",
+    "originalNumber": "",
+    "sourceRow": 351,
+    "type": "judgment",
+    "stem": "12kV及以上开关柜内的穿柜套管、触头盒应采用双屏蔽结构，其等电位连线（均压环）应长度适中,并与母线及部件内壁可靠连接。",
+    "options": {
+      "A": "正确",
+      "B": "错误"
+    },
+    "correctAnswer": "B",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:e877701ebc4c",
+    "originalNumber": "",
+    "sourceRow": 352,
+    "type": "judgment",
+    "stem": "自动调谐消弧线圈投入运行后，应定期（时间间隔不大于5年）根据实际测量的系统电容电流对其自动调谐功能的准确性进行校核。",
+    "options": {
+      "A": "正确",
+      "B": "错误"
+    },
+    "correctAnswer": "B",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:7f2892546663",
+    "originalNumber": "",
+    "sourceRow": 353,
+    "type": "judgment",
+    "stem": "一键顺控指令在执行前必须满足的初始条件，操作条件满足才允许启动指令执行，操作条件不满足禁止指令执行。",
+    "options": {
+      "A": "正确",
+      "B": "错误"
+    },
+    "correctAnswer": "A",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:7f165bb856b2",
+    "originalNumber": "",
+    "sourceRow": 354,
+    "type": "judgment",
+    "stem": "分合闸位置双确认是指通过至少两个同源的状态指示在一定时间范围内发送对应变化来确认开关设备的分合闸位置。",
+    "options": {
+      "A": "正确",
+      "B": "错误"
+    },
+    "correctAnswer": "B",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:e27b98b5f97d",
+    "originalNumber": "",
+    "sourceRow": 355,
+    "type": "judgment",
+    "stem": "在设备缺陷未消除前，机器人应对该设备进行持续跟踪巡检。",
+    "options": {
+      "A": "正确",
+      "B": "错误"
+    },
+    "correctAnswer": "A",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:81c63cfee387",
+    "originalNumber": "",
+    "sourceRow": 356,
+    "type": "judgment",
+    "stem": "部分巡视终端故障时，可采用其他巡视终端补充，若导致II类点位不能覆盖的情况，要恢复人工巡视作业模式。",
+    "options": {
+      "A": "正确",
+      "B": "错误"
+    },
+    "correctAnswer": "B",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:a58d7152d7c9",
+    "originalNumber": "",
+    "sourceRow": 357,
+    "type": "judgment",
+    "stem": "试运行期间，智能巡视与人工例行巡视同步开展，周期按智能巡视周期执行。",
+    "options": {
+      "A": "正确",
+      "B": "错误"
+    },
+    "correctAnswer": "B",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:05925d44ef80",
+    "originalNumber": "",
+    "sourceRow": 358,
+    "type": "judgment",
+    "stem": "带电红外检测在夜间进行室外检测，其检测效果通常比白天好，原因是避开了阳光的反射干扰。",
+    "options": {
+      "A": "正确",
+      "B": "错误"
+    },
+    "correctAnswer": "A",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:b5496aca6097",
+    "originalNumber": "",
+    "sourceRow": 359,
+    "type": "judgment",
+    "stem": "操作前应先核对系统方式、设备名称、编号和位置，操作中应认真执行监护复诵制度（单人操作时不需高声唱票），宜全过程录音。",
+    "options": {
+      "A": "正确",
+      "B": "错误"
+    },
+    "correctAnswer": "B",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:8dd0648c8955",
+    "originalNumber": "",
+    "sourceRow": 360,
+    "type": "judgment",
+    "stem": "雷雨时，在采取安全防护措施后，巡视人员可以接近避雷器。",
+    "options": {
+      "A": "正确",
+      "B": "错误"
+    },
+    "correctAnswer": "B",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:6bd0955d9451",
+    "originalNumber": "",
+    "sourceRow": 361,
+    "type": "judgment",
+    "stem": "两路不同站用变电源供电的负荷回路不得并列运行，站用交流环网严禁开环运行。",
+    "options": {
+      "A": "正确",
+      "B": "错误"
+    },
+    "correctAnswer": "B",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:b1827268093b",
+    "originalNumber": "",
+    "sourceRow": 362,
+    "type": "judgment",
+    "stem": "每半年度对事故照明试验一次。",
+    "options": {
+      "A": "正确",
+      "B": "错误"
+    },
+    "correctAnswer": "B",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:916351cfa03f",
+    "originalNumber": "",
+    "sourceRow": 363,
+    "type": "judgment",
+    "stem": "某隔离开关因电气回路故障无法进行电动操作，在无法及时处理的情况下，运维人员应暂停操作，等电气回路修复后再操作。",
+    "options": {
+      "A": "正确",
+      "B": "错误"
+    },
+    "correctAnswer": "B",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:4c3f3bd6b061",
+    "originalNumber": "",
+    "sourceRow": 364,
+    "type": "judgment",
+    "stem": "母线单相接地时，监控后台发出接地信号，同时母线一相电压降低或者为零，其他两相不变。",
+    "options": {
+      "A": "正确",
+      "B": "错误"
+    },
+    "correctAnswer": "B",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:630cbd475401",
+    "originalNumber": "",
+    "sourceRow": 365,
+    "type": "judgment",
+    "stem": "全面巡视时应检查隔离开关“远方/就地”切换把手、“电动/手动”切换把手位置正确。",
+    "options": {
+      "A": "正确",
+      "B": "错误"
+    },
+    "correctAnswer": "A",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:eeb1ce7c12bb",
+    "originalNumber": "",
+    "sourceRow": 366,
+    "type": "judgment",
+    "stem": "设备故障跳闸后，未查找到故障原因时，应联系检修人员进行SF6电流互感器微水检测检测。",
+    "options": {
+      "A": "正确",
+      "B": "错误"
+    },
+    "correctAnswer": "B",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:77060d167f80",
+    "originalNumber": "",
+    "sourceRow": 367,
+    "type": "judgment",
+    "stem": "室内组合电器在事故发生后10min之内，只准抢救人员进入室内。",
+    "options": {
+      "A": "正确",
+      "B": "错误"
+    },
+    "correctAnswer": "B",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:d3896f87a6cf",
+    "originalNumber": "",
+    "sourceRow": 368,
+    "type": "judgment",
+    "stem": "手动拉开隔离开关开始时应慢而谨慎，当触头刚刚分开的时刻应迅速拉开，然后检查动静触头断开是否到位。",
+    "options": {
+      "A": "正确",
+      "B": "错误"
+    },
+    "correctAnswer": "A",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:94f39486b11a",
+    "originalNumber": "",
+    "sourceRow": 369,
+    "type": "judgment",
+    "stem": "未安装于隔离手车上的熔断器，更换前应拉开电压互感器一次隔离开关，对熔断器两侧验电并接地后进行更换。",
+    "options": {
+      "A": "正确",
+      "B": "错误"
+    },
+    "correctAnswer": "A",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:36dd1fb56fdf",
+    "originalNumber": "",
+    "sourceRow": 370,
+    "type": "judgment",
+    "stem": "现场温度计指示的温度、控制室温度显示装置、监控系统的温度基本保持一致，误差一般不超过5℃。",
+    "options": {
+      "A": "正确",
+      "B": "错误"
+    },
+    "correctAnswer": "A",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:915a4ea2386a",
+    "originalNumber": "",
+    "sourceRow": 371,
+    "type": "judgment",
+    "stem": "新安装的阀控密封蓄电池组，应进行全核对性放电试验以后每隔两年进行一次核对性放电试验。",
+    "options": {
+      "A": "正确",
+      "B": "错误"
+    },
+    "correctAnswer": "A",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:5695c017dc18",
+    "originalNumber": "",
+    "sourceRow": 372,
+    "type": "judgment",
+    "stem": "新投入或大修后（含二次回路更动）的电压互感器可以不用核相。",
+    "options": {
+      "A": "正确",
+      "B": "错误"
+    },
+    "correctAnswer": "B",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:c66838a8d827",
+    "originalNumber": "",
+    "sourceRow": 373,
+    "type": "judgment",
+    "stem": "蓄电池交流电源故障较长时间不能恢复时，应尽可能调整直流系统运行方式。",
+    "options": {
+      "A": "正确",
+      "B": "错误"
+    },
+    "correctAnswer": "B",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:adf6a15c5c92",
+    "originalNumber": "",
+    "sourceRow": 374,
+    "type": "judgment",
+    "stem": "液压操动机构的断路器，在分闸、合闸远方传动操作时，现场人员应尽量避开高压管道接口。",
+    "options": {
+      "A": "正确",
+      "B": "错误"
+    },
+    "correctAnswer": "B",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:12cfcffe32a5",
+    "originalNumber": "",
+    "sourceRow": 375,
+    "type": "judgment",
+    "stem": "由于继电保护动作使电容器开关跳闸，在未查明原因前，可以试送一次。",
+    "options": {
+      "A": "正确",
+      "B": "错误"
+    },
+    "correctAnswer": "B",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:ab8ad987b9b6",
+    "originalNumber": "",
+    "sourceRow": 376,
+    "type": "judgment",
+    "stem": "运行中应检查吸湿器呼吸畅通，吸湿剂潮解变色部分不应超过总量的2/3。",
+    "options": {
+      "A": "正确",
+      "B": "错误"
+    },
+    "correctAnswer": "A",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:234f3df6a363",
+    "originalNumber": "",
+    "sourceRow": 377,
+    "type": "judgment",
+    "stem": "运维班及变电站现场，应具备各类完整的运维记录、台账；纸质记录至少保存一年，重要记录应长期保存。",
+    "options": {
+      "A": "正确",
+      "B": "错误"
+    },
+    "correctAnswer": "A",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:b736573ff8fa",
+    "originalNumber": "",
+    "sourceRow": 378,
+    "type": "judgment",
+    "stem": "运维人员因故离岗连续三个月以上者，应经过培训并履行电力安全规程考试，即可上岗正式承担运维工作。",
+    "options": {
+      "A": "正确",
+      "B": "错误"
+    },
+    "correctAnswer": "B",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:08e13d3f931a",
+    "originalNumber": "",
+    "sourceRow": 379,
+    "type": "judgment",
+    "stem": "在对断路器进行例行巡视时，要检查断路器基础构架无破损、开裂、下沉，支架无锈蚀、松动或变形，无鸟巢、蜂窝等异物。",
+    "options": {
+      "A": "正确",
+      "B": "错误"
+    },
+    "correctAnswer": "A",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:ccb3bb15409e",
+    "originalNumber": "",
+    "sourceRow": 380,
+    "type": "judgment",
+    "stem": "在线监测设备不同于主设备，单独确定巡视周期进行巡视、检查。",
+    "options": {
+      "A": "正确",
+      "B": "错误"
+    },
+    "correctAnswer": "B",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:d1b5abf5938e",
+    "originalNumber": "",
+    "sourceRow": 381,
+    "type": "judgment",
+    "stem": "《变电验收管理规定第1分册油浸式变压器（电抗器）验收细则》：放气塞应位于套管法兰最低处，无渗漏。",
+    "options": {
+      "A": "正确",
+      "B": "错误"
+    },
+    "correctAnswer": "B",
+    "chapter": "",
+    "category": "变电检修（变压器）",
+    "sourceSheet": "变电检修（变压器）"
+  },
+  {
+    "id": "substation-primary:13af50f740eb",
+    "originalNumber": 4,
+    "sourceRow": 7,
+    "type": "single",
+    "stem": "500kV及以上电压等级并联电抗器的中性点电抗器(  )应进行短时感应耐压试验（ACSD）。",
+    "options": {
+      "A": "出厂试验",
+      "B": "可靠断开",
+      "C": "安全隔离",
+      "D": "临时接地"
+    },
+    "correctAnswer": "A",
+    "chapter": "",
+    "category": "Sheet1",
+    "sourceSheet": "Sheet1"
+  },
+  {
+    "id": "substation-primary:8bfd484d27b9",
+    "originalNumber": 4,
+    "sourceRow": 8,
+    "type": "single",
+    "stem": "2台有载调压变压器并联运行时，允许（    ）%变压器额定负荷电流及以下情况时进行分接变换操作，不得在单台变压器上进行连续2个分接变化操作。",
+    "options": {
+      "A": "70",
+      "B": "75",
+      "C": "80",
+      "D": "85"
+    },
+    "correctAnswer": "D",
+    "chapter": "",
+    "category": "Sheet1",
+    "sourceSheet": "Sheet1"
+  },
+  {
+    "id": "substation-primary:17387e706743",
+    "originalNumber": 4,
+    "sourceRow": 9,
+    "type": "single",
+    "stem": "(  )kVA及以上电力变压器应采取措施保证变压器油不与空气直接接触（如装隔膜装置）。",
+    "options": {
+      "A": "8000kVA",
+      "B": "16000kVA",
+      "C": "3150kVA",
+      "D": "6300kVA"
+    },
+    "correctAnswer": "A",
+    "chapter": "",
+    "category": "Sheet1",
+    "sourceSheet": "Sheet1"
+  },
+  {
+    "id": "substation-primary:d26f4971aa74",
+    "originalNumber": 4,
+    "sourceRow": 10,
+    "type": "single",
+    "stem": "(  )kV及以上电压等级变压器套管接线端子（抱箍线夹）应采用T2纯铜材质热挤压成型。禁止采用黄铜材质或铸造成型的抱箍线夹。",
+    "options": {
+      "A": "110(66)",
+      "B": "220",
+      "C": "750",
+      "D": "200"
+    },
+    "correctAnswer": "A",
+    "chapter": "",
+    "category": "Sheet1",
+    "sourceSheet": "Sheet1"
+  },
+  {
+    "id": "substation-primary:f74b680914ba",
+    "originalNumber": 4,
+    "sourceRow": 11,
+    "type": "single",
+    "stem": "110（66）kV-220kV变压器出厂验收环节，油中气体含量应符合以下标准，氢气小于(  )、乙炔为0、总烃小于20uL/L特别注意有无增长。",
+    "options": {
+      "A": "5uL/L",
+      "B": "10uL/L",
+      "C": "15uL/L",
+      "D": "20uL/L"
+    },
+    "correctAnswer": "B",
+    "chapter": "",
+    "category": "Sheet1",
+    "sourceSheet": "Sheet1"
+  },
+  {
+    "id": "substation-primary:a36ed0f5a856",
+    "originalNumber": 4,
+    "sourceRow": 12,
+    "type": "single",
+    "stem": "1600kVA以上的电力变压器直流电阻的标准是：各相间的差别不应大于三相平均值的2%，无中性点引出时线间差别不应大于三相平均值的1%，变压器大修后应测量(  )的直流电阻。",
+    "options": {
+      "A": "所有各分头",
+      "B": "中间分头",
+      "C": "最大分头",
+      "D": "最小分头"
+    },
+    "correctAnswer": "A",
+    "chapter": "",
+    "category": "Sheet1",
+    "sourceSheet": "Sheet1"
+  },
+  {
+    "id": "substation-primary:2fccbd467355",
+    "originalNumber": 4,
+    "sourceRow": 13,
+    "type": "single",
+    "stem": "MOV高、低压引线排的连接不应使端子受到额外的应力，其(  )应满足制造厂家要求。",
+    "options": {
+      "A": "导电",
+      "B": "截面",
+      "C": "绝缘",
+      "D": "抗压"
+    },
+    "correctAnswer": "B",
+    "chapter": "",
+    "category": "Sheet1",
+    "sourceSheet": "Sheet1"
+  },
+  {
+    "id": "substation-primary:d4089836e1a5",
+    "originalNumber": 4,
+    "sourceRow": 14,
+    "type": "single",
+    "stem": "MR公司的M型有载分接开关，完成一个分接的操作时间为(  )s。",
+    "options": {
+      "A": "2",
+      "B": "3.5",
+      "C": "4",
+      "D": "5.3"
+    },
+    "correctAnswer": "D",
+    "chapter": "",
+    "category": "Sheet1",
+    "sourceSheet": "Sheet1"
+  },
+  {
+    "id": "substation-primary:b3ee17e715ff",
+    "originalNumber": 4,
+    "sourceRow": 15,
+    "type": "single",
+    "stem": "并联电容器组支柱绝缘子安装绝缘垫片厚度(  )，位于绝缘子顶帽上，尺寸与顶帽一致。",
+    "options": {
+      "A": "≤4mm",
+      "B": "≤3mm",
+      "C": "≤5mm",
+      "D": "≤6mm"
+    },
+    "correctAnswer": "A",
+    "chapter": "",
+    "category": "Sheet1",
+    "sourceSheet": "Sheet1"
+  },
+  {
+    "id": "substation-primary:ae54e02f022e",
+    "originalNumber": 4,
+    "sourceRow": 16,
+    "type": "single",
+    "stem": "不论高压设备带电与否，值班人员不得单独移开，或越过遮栏进行工作；若有必要移遮栏时，必须有监护人在场，检查10kV所用变压器必须保持足够安全距离，应不小于：(  )。",
+    "options": {
+      "A": "0.4米",
+      "B": "0.5米",
+      "C": "0.7米",
+      "D": "1米"
+    },
+    "correctAnswer": "C",
+    "chapter": "",
+    "category": "Sheet1",
+    "sourceSheet": "Sheet1"
+  },
+  {
+    "id": "substation-primary:11e009f45edd",
+    "originalNumber": 4,
+    "sourceRow": 17,
+    "type": "single",
+    "stem": "额定电压500kV的油浸式变压器、电抗器应在充满合格油，静置一定时间后，方可进行耐压试验，其静置时间如无制造厂规定，则应是(  )。",
+    "options": {
+      "A": "≥84h",
+      "B": "≥72h",
+      "C": "≥60h",
+      "D": "≥48h"
+    },
+    "correctAnswer": "B",
+    "chapter": "",
+    "category": "Sheet1",
+    "sourceSheet": "Sheet1"
+  },
+  {
+    "id": "substation-primary:d1355dd47e2e",
+    "originalNumber": 4,
+    "sourceRow": 18,
+    "type": "single",
+    "stem": "金属波纹储油柜更换后在限定体积时压力(  )，时间12h应无渗漏（内油式不能充压）。",
+    "options": {
+      "A": "0.03 MPa～0.04MPa",
+      "B": "0.02 MPa～0.03MPa",
+      "C": "0.04 MPa～0.05MPa",
+      "D": "0.05 MPa～0.06MPa"
+    },
+    "correctAnswer": "B",
+    "chapter": "",
+    "category": "Sheet1",
+    "sourceSheet": "Sheet1"
+  },
+  {
+    "id": "substation-primary:a7e19d38f279",
+    "originalNumber": 4,
+    "sourceRow": 19,
+    "type": "single",
+    "stem": "容量为1600kVA以上干式站用变进行短路阻抗测量，要求初值差不大于(  )%；三相之间的最大相对互差不大于(  )%。",
+    "options": {
+      "A": "±1，2",
+      "B": "±1,2.5",
+      "C": "±2,2",
+      "D": "±2,2.5"
+    },
+    "correctAnswer": "D",
+    "chapter": "",
+    "category": "Sheet1",
+    "sourceSheet": "Sheet1"
+  },
+  {
+    "id": "substation-primary:bd3ab8ace64f",
+    "originalNumber": 4,
+    "sourceRow": 20,
+    "type": "single",
+    "stem": "油浸式站用变有载分接开关装入站用变前和装入站用变并固定在油箱顶部后进行切换开关油箱密封试验,油压(  )，24h无渗漏。",
+    "options": {
+      "A": "0.05MPa",
+      "B": "0.5MPa",
+      "C": "0.015MPa",
+      "D": "0.15MPa"
+    },
+    "correctAnswer": "A",
+    "chapter": "",
+    "category": "Sheet1",
+    "sourceSheet": "Sheet1"
+  },
+  {
+    "id": "substation-primary:a6af62a5cc99",
+    "originalNumber": 4,
+    "sourceRow": 21,
+    "type": "single",
+    "stem": "油浸站用变各处阀门应有明显的(  )标志，操作灵活。",
+    "options": {
+      "A": "“开”与“关”",
+      "B": "“好”与“坏”",
+      "C": "“工作”与“备用”",
+      "D": "“启动”与“停止”"
+    },
+    "correctAnswer": "A",
+    "chapter": "",
+    "category": "Sheet1",
+    "sourceSheet": "Sheet1"
+  },
+  {
+    "id": "substation-primary:011b46ec88e3",
+    "originalNumber": 4,
+    "sourceRow": 22,
+    "type": "single",
+    "stem": "有载调压开关手摇操作检查，必须操作(   )。",
+    "options": {
+      "A": "0.5循环",
+      "B": "1个循环",
+      "C": "1.5个循环",
+      "D": "2个循环"
+    },
+    "correctAnswer": "B",
+    "chapter": "",
+    "category": "Sheet1",
+    "sourceSheet": "Sheet1"
+  },
+  {
+    "id": "substation-primary:d5920090f98a",
+    "originalNumber": 4,
+    "sourceRow": 23,
+    "type": "single",
+    "stem": "有载分接开关检修时，应要求过渡电阻无断裂，直流电阻阻值与产品出厂铭牌数据相比，其偏差值不大于±(  )。",
+    "options": {
+      "A": "0.1",
+      "B": "0.2",
+      "C": "0.3",
+      "D": "0.4"
+    },
+    "correctAnswer": "A",
+    "chapter": "",
+    "category": "Sheet1",
+    "sourceSheet": "Sheet1"
+  },
+  {
+    "id": "substation-primary:1f29fb381120",
+    "originalNumber": 4,
+    "sourceRow": 24,
+    "type": "single",
+    "stem": "在检修有载分接开关的切换开关时，除检查定触头的行程之外，还应同时检查定、动触头与主触头的配合。检查的方法是：缓慢转动切换开关，当动触头刚离开主触头的一瞬间，定触头的压缩行程在新触头大约应为2.5mm；运行过的触头当压缩行程大于0.6mm时仍可继续运行，小于等于(  )mm时必须调整主触头。",
+    "options": {
+      "A": "0.6",
+      "B": "1.0",
+      "C": "1.5",
+      "D": "2.0"
+    },
+    "correctAnswer": "A",
+    "chapter": "",
+    "category": "Sheet1",
+    "sourceSheet": "Sheet1"
+  },
+  {
+    "id": "substation-primary:d697a8bbb5dc",
+    "originalNumber": 4,
+    "sourceRow": 25,
+    "type": "single",
+    "stem": "真空热油循环干燥完成后，变压器即可以以(  )速度降温(真空仍保持不变)。",
+    "options": {
+      "A": "0℃/h～5℃/h",
+      "B": "5℃/h～10℃/h",
+      "C": "10℃/h～15℃/h",
+      "D": "15℃/h～20℃/h"
+    },
+    "correctAnswer": "C",
+    "chapter": "",
+    "category": "Sheet1",
+    "sourceSheet": "Sheet1"
+  },
+  {
+    "id": "substation-primary:0dc56b05a83f",
+    "originalNumber": 4,
+    "sourceRow": 26,
+    "type": "single",
+    "stem": "安装布置电抗器相互之间的中心距离，不宜小于电抗器直径的(  )倍。",
+    "options": {
+      "A": "0.7",
+      "B": "1.7",
+      "C": "2.7",
+      "D": "3.7"
+    },
+    "correctAnswer": "B",
+    "chapter": "",
+    "category": "Sheet1",
+    "sourceSheet": "Sheet1"
+  },
+  {
+    "id": "substation-primary:6bb13dcebf63",
+    "originalNumber": 4,
+    "sourceRow": 27,
+    "type": "single",
+    "stem": "电流互感器投运前绝缘油介质损耗因数tanδ（90℃）%,66kV-330kV应不大于(  )。",
+    "options": {
+      "A": "1%",
+      "B": "0.5%",
+      "C": "1.5%",
+      "D": "2%"
+    },
+    "correctAnswer": "A",
+    "chapter": "",
+    "category": "Sheet1",
+    "sourceSheet": "Sheet1"
+  },
+  {
+    "id": "substation-primary:9ae9f065a3e9",
+    "originalNumber": 4,
+    "sourceRow": 28,
+    "type": "single",
+    "stem": "电容式套管油中溶解气体含量注意值为：甲烷100uL/L，乙炔5uL/L，氢(  )uL/L。",
+    "options": {
+      "A": "100",
+      "B": "5",
+      "C": "500",
+      "D": "50"
+    },
+    "correctAnswer": "C",
+    "chapter": "",
+    "category": "Sheet1",
+    "sourceSheet": "Sheet1"
+  },
+  {
+    "id": "substation-primary:22c207f31c8f",
+    "originalNumber": 4,
+    "sourceRow": 29,
+    "type": "single",
+    "stem": "电阻（远传）温度计应由专业人员进行校验，全刻度准确度±(  )℃。",
+    "options": {
+      "A": "0.5",
+      "B": "1.0",
+      "C": "1.5",
+      "D": "2.0"
+    },
+    "correctAnswer": "B",
+    "chapter": "",
+    "category": "Sheet1",
+    "sourceSheet": "Sheet1"
+  },
+  {
+    "id": "substation-primary:2fb28aa84ca5",
+    "originalNumber": 4,
+    "sourceRow": 30,
+    "type": "single",
+    "stem": "事故油池，液面不超过(  )，油不外渗。",
+    "options": {
+      "A": "1/3",
+      "B": "2/3",
+      "C": "1/2",
+      "D": "3/5"
+    },
+    "correctAnswer": "B",
+    "chapter": "",
+    "category": "Sheet1",
+    "sourceSheet": "Sheet1"
+  },
+  {
+    "id": "substation-primary:1202dd8ce604",
+    "originalNumber": 4,
+    "sourceRow": 31,
+    "type": "single",
+    "stem": "油浸式电力变压器装设水银温度计刻度为(  )。",
+    "options": {
+      "A": "0～50℃",
+      "B": "0～100℃",
+      "C": "0～120℃",
+      "D": "0～45℃"
+    },
+    "correctAnswer": "C",
+    "chapter": "",
+    "category": "Sheet1",
+    "sourceSheet": "Sheet1"
+  },
+  {
+    "id": "substation-primary:123bcffe45ee",
+    "originalNumber": 4,
+    "sourceRow": 32,
+    "type": "single",
+    "stem": "运行中的电流互感器气体压力下降到(  )（相对压力）以下，检修后应进行老练和交流耐压试验。",
+    "options": {
+      "A": "0.1MPa",
+      "B": "0.2MPa",
+      "C": "0.3MPa",
+      "D": "0.4MPa"
+    },
+    "correctAnswer": "B",
+    "chapter": "",
+    "category": "Sheet1",
+    "sourceSheet": "Sheet1"
+  },
+  {
+    "id": "substation-primary:0205053d95dc",
+    "originalNumber": 4,
+    "sourceRow": 33,
+    "type": "single",
+    "stem": "变压器投运前绝缘油验收标准规定：110kV水分≤(  )（mg/L）。",
+    "options": {
+      "A": "20",
+      "B": "15",
+      "C": "10",
+      "D": "8"
+    },
+    "correctAnswer": "A",
+    "chapter": "",
+    "category": "Sheet1",
+    "sourceSheet": "Sheet1"
+  },
+  {
+    "id": "substation-primary:22ac5dcfb001",
+    "originalNumber": 4,
+    "sourceRow": 34,
+    "type": "single",
+    "stem": "变压器投运前绝缘油验收标准规定：220kV水分≤(  )（mg/L）。",
+    "options": {
+      "A": "20",
+      "B": "15",
+      "C": "10",
+      "D": "8"
+    },
+    "correctAnswer": "B",
+    "chapter": "",
+    "category": "Sheet1",
+    "sourceSheet": "Sheet1"
+  },
+  {
+    "id": "substation-primary:2d35c2ba20cd",
+    "originalNumber": 4,
+    "sourceRow": 35,
+    "type": "single",
+    "stem": "变压器投运前绝缘油验收标准规定：66kV-220kV击穿电压≥(  )kV。",
+    "options": {
+      "A": "30",
+      "B": "35",
+      "C": "45",
+      "D": "50"
+    },
+    "correctAnswer": "C",
+    "chapter": "",
+    "category": "Sheet1",
+    "sourceSheet": "Sheet1"
+  },
+  {
+    "id": "substation-primary:7f71e73493f5",
+    "originalNumber": 4,
+    "sourceRow": 36,
+    "type": "single",
+    "stem": "电力变压器铁心用热轧硅钢片制造时，磁通密度应选择1.4～1.5T；用冷轧钢片制造时，磁通密度应选择(  )。",
+    "options": {
+      "A": "1.4～1.5T",
+      "B": "1.6～1.7T",
+      "C": "1.39～1.45T",
+      "D": "1.2～1.3T"
+    },
+    "correctAnswer": "B",
+    "chapter": "",
+    "category": "Sheet1",
+    "sourceSheet": "Sheet1"
+  },
+  {
+    "id": "substation-primary:77d919e8020a",
+    "originalNumber": 4,
+    "sourceRow": 37,
+    "type": "single",
+    "stem": "某变压器的型号为SFP-70000／220，Yn，d11连接。电压：242000±2×2.5%／13800V。电流：167.3／2930A。 做单相空载试验数据如下： ab励磁，bc短路：电压为13794V，电流Ioab＝55A，损耗Poab＝61380W。bc励磁，ca短路：电压为13794V，电流Iobc＝55A，损耗Pobc＝61380W。 ca励磁，ab短路：电压为13794V，电流Ioca＝66A，损耗Poca＝86460W。 则三相空载损耗是(  )W。",
+    "options": {
+      "A": "104600",
+      "B": "61380",
+      "C": "86460",
+      "D": "172920"
+    },
+    "correctAnswer": "A",
+    "chapter": "",
+    "category": "Sheet1",
+    "sourceSheet": "Sheet1"
+  },
+  {
+    "id": "substation-primary:29c4ac317051",
+    "originalNumber": 4,
+    "sourceRow": 38,
+    "type": "single",
+    "stem": "一般通过测量油中的糠醛含量，当其含量达到(  )时，说明绝缘纸严重老化，该变压器应该报废。",
+    "options": {
+      "A": "1mg/L",
+      "B": "2mg/L",
+      "C": "3mg/L",
+      "D": "4mg/L"
+    },
+    "correctAnswer": "D",
+    "chapter": "",
+    "category": "Sheet1",
+    "sourceSheet": "Sheet1"
+  }
+]

@@ -1,0 +1,18 @@
+刷题程序新工程模板
+
+使用方法：
+1. 将整个文件夹复制到目标位置，并按需要重命名。
+2. 在新工程文件夹中运行 pnpm install。
+3. 运行 pnpm dev，或双击“打开刷题程序.cmd”。
+
+更换题库：
+- 用新题库替换 public/questions.json。
+- 用新题图替换 public/question-images 文件夹中的内容。
+- 保持 questions.json 中的图片路径格式为 /question-images/文件名。
+
+如果需要重新从 PDF 提取题目：
+- 将源 PDF 放到工程根目录并命名为 question bank.pdf。
+- 安装 requirements.txt 中的 Python 依赖。
+- 当前 scripts 中的提取与解析规则针对原安规题库，题库版式改变时需要调整。
+
+本模板不包含 node_modules、.venv、dist、release、portable 等可重新生成的内容。
